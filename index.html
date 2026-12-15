@@ -62,7 +62,7 @@
   @keyframes mark-rise{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
   @keyframes copy-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){.hero-mark svg,.eyebrow,h1{animation:none}}
-  .intro{padding:40px 0 24px}
+  .intro{padding:48px 0 32px}
   .lede{max-width:46em;color:var(--muted);font-size:clamp(16px,2.2vw,19px);margin:0}
   .lede + .lede{margin-top:16px}
   .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
@@ -92,9 +92,12 @@
   .facts dl{display:grid;grid-template-columns:auto 1fr;gap:14px 24px;font-size:15px}
   .facts dt{color:var(--muted)}
 
-  .diagram{margin:0 0 56px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--paper)}
-  .diagram img,.diagram object{display:block;width:100%;height:auto}
-  .diagram figcaption{padding:14px 18px;font-size:13px;color:#5a6d82;border-top:1px solid rgba(12,23,48,.12)}
+  .sdlc-fold{min-height:calc(50svh - 36px);display:flex;align-items:center;padding:20px 0 28px;background:var(--paper)}
+  .sdlc-fold .wrap{width:100%}
+  .diagram{margin:0;border:1px solid rgba(12,23,48,.1);border-radius:16px;overflow:hidden;background:var(--paper)}
+  .diagram img,.diagram object{display:block;width:100%;height:auto;max-height:calc(50svh - 88px);object-fit:contain}
+  .diagram figcaption{padding:10px 16px;font-size:12px;color:#5a6d82;border-top:1px solid rgba(12,23,48,.1)}
+  .intro{border-top:1px solid var(--line)}
 
   .contact{text-align:center;padding:120px 0}
   .contact h2{font-size:clamp(36px,5vw,60px);max-width:16ch;margin:0 auto 20px}
@@ -111,6 +114,8 @@
     .hero{height:calc(48svh - 36px);min-height:260px;max-height:440px;padding:28px 0}
     .hero .wrap{grid-template-columns:1fr auto;gap:20px}
     .hero-mark svg{width:min(34vw,160px)}
+    .sdlc-fold{min-height:auto;padding:16px 0 20px}
+    .diagram img{max-height:none}
     .intro{padding:28px 0 16px}
     h1{font-size:clamp(26px,7.5vw,44px);max-width:12ch}
     section{padding:72px 0}
@@ -121,6 +126,8 @@
     .hero .wrap{grid-template-columns:1fr;gap:22px}
     .hero-mark{justify-content:flex-start;order:-1}
     .hero-mark svg{width:min(42vw,132px)}
+    .sdlc-fold{padding:12px 0 16px}
+    .diagram figcaption{font-size:11px;padding:8px 12px}
     .eyebrow{font-size:11px;letter-spacing:.18em;margin-bottom:14px}
     h1{font-size:clamp(24px,8vw,34px);max-width:14ch}
     .cta{flex-direction:column;align-items:stretch}
@@ -140,6 +147,7 @@
       </span>
     </a>
     <ul>
+      <li><a href="#sdlc">Method</a></li>
       <li><a href="#offer">Offer</a></li>
       <li><a href="#believe">Beliefs</a></li>
       <li><a href="#about">About</a></li>
@@ -165,6 +173,15 @@
       </div>
     </div>
   </div>
+
+  <section id="sdlc" class="sdlc-fold" aria-label="Agentic SDLC">
+    <div class="wrap">
+      <figure class="diagram">
+        <img src="brand/illustrations/agentic-sdlc.svg" width="1280" height="780" alt="Agentic SDLC diagram">
+        <figcaption>Requirements → implement → deploy → quality gates → monitor &amp; react → observe &amp; learn → feedback. Outside-in intelligence enters with human approval. Classifiers escalate to humans.</figcaption>
+      </figure>
+    </div>
+  </section>
 
   <div class="intro">
     <div class="wrap">
@@ -234,10 +251,6 @@
         <h2>Agentic Methodology, from day one</h2>
         <p>Agents, pipeline, security, monitoring and compliance controls are in place on day one. Keeping that method current as the tools change is our job.</p>
       </div>
-      <figure class="diagram">
-        <img src="brand/illustrations/agentic-sdlc.svg" width="1280" height="780" alt="Agentic SDLC diagram">
-        <figcaption>Requirements → implement → deploy → quality gates → monitor &amp; react → observe &amp; learn → feedback. Outside-in intelligence — tools, practices, methodology and research — enters with human approval. Classifiers escalate to humans.</figcaption>
-      </figure>
       <div class="services">
         <div class="card"><div class="num">Now</div><h3>Nobody waits</h3><p>An agent picks up each request at once. Routine changes ship. Anything of consequence goes to a senior architect.</p></div>
         <div class="card"><div class="num">Cost</div><h3>Running costs fall</h3><p>We keep finding low-cost ways to run your system, and we build instead of renting when it pays.</p></div>
