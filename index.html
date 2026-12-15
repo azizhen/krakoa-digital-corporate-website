@@ -45,26 +45,26 @@
   .btn:hover{transform:translateY(-1px)}
   .btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}
 
-  .hero{height:auto;min-height:0;max-height:none;display:flex;align-items:center;padding:36px 0 32px;position:relative;overflow:hidden;
+  .hero{height:calc(50svh - 36px);min-height:280px;max-height:520px;display:flex;align-items:center;padding:40px 0;position:relative;overflow:hidden;
     background:linear-gradient(90deg,#0a1229 0%,#0c1730 55%,#101c38 100%);width:100%}
-  .hero::after{content:"";position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:min(40vw,360px);height:min(40vw,360px);
-    border-radius:50%;background:radial-gradient(circle,rgba(49,130,206,.18) 0%,rgba(42,127,142,.10) 38%,transparent 68%);pointer-events:none}
-  .hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.7fr);align-items:center;gap:clamp(20px,3vw,40px)}
+  .hero::after{content:"";position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:min(52vw,480px);height:min(52vw,480px);
+    border-radius:50%;background:radial-gradient(circle,rgba(49,130,206,.22) 0%,rgba(42,127,142,.12) 38%,transparent 68%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(24px,4vw,56px)}
   .hero-copy{min-width:0}
   .hero-mark{display:flex;align-items:center;justify-content:flex-end;min-width:0}
-  .hero-mark svg{width:min(100%,180px);height:auto;aspect-ratio:1;animation:mark-rise .9s ease-out both}
-  .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.22em;color:#7a9eaa;margin-bottom:12px;font-weight:500;
+  .hero-mark svg{width:min(100%,340px);height:auto;aspect-ratio:1;animation:mark-rise .9s ease-out both}
+  .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.22em;color:#7a9eaa;margin-bottom:18px;font-weight:500;
     animation:copy-in .7s ease-out both}
-  h1{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4.2vw,48px);line-height:1.08;letter-spacing:-.02em;max-width:18ch;color:#fff;
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,5.2vw,64px);line-height:1.08;letter-spacing:-.02em;max-width:16ch;color:#fff;
     animation:copy-in .7s ease-out .08s both}
   h1 em,.lede em{font-style:italic;color:var(--accent);font-weight:500}
-  @keyframes mark-rise{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
-  @keyframes copy-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes mark-rise{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
+  @keyframes copy-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){.hero-mark svg,.eyebrow,h1{animation:none}}
-  .intro{padding:28px 0 20px;border-top:1px solid var(--line)}
-  .lede{max-width:46em;color:var(--muted);font-size:clamp(15px,1.9vw,17px);margin:0}
-  .lede + .lede{margin-top:12px}
-  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .intro{padding:40px 0 24px;border-top:1px solid var(--line)}
+  .lede{max-width:46em;color:var(--muted);font-size:clamp(16px,2.2vw,19px);margin:0}
+  .lede + .lede{margin-top:16px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 
   section{padding:96px 0;border-top:1px solid var(--line)}
   .sec-head{display:grid;grid-template-columns:1fr 2fr;gap:48px;margin-bottom:56px}
@@ -91,11 +91,6 @@
   .facts dl{display:grid;grid-template-columns:auto 1fr;gap:14px 24px;font-size:15px}
   .facts dt{color:var(--muted)}
 
-  .sdlc-fold{display:flex;align-items:center;padding:12px 0 28px;background:var(--ink);border-top:1px solid var(--line)}
-  .sdlc-fold .wrap{width:100%}
-  .diagram{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--ink-2)}
-  .diagram img,.diagram object{display:block;width:100%;height:auto;max-height:min(42svh,420px);object-fit:contain}
-
   .contact{text-align:center;padding:120px 0}
   .contact h2{font-size:clamp(36px,5vw,60px);max-width:16ch;margin:0 auto 20px}
   .contact p{color:var(--muted);margin-bottom:36px}
@@ -108,23 +103,19 @@
     .sec-head,.about{grid-template-columns:1fr;gap:20px}
     .services{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr 1fr}
-    .hero{padding:28px 0 24px}
+    .hero{height:calc(48svh - 36px);min-height:260px;max-height:440px;padding:28px 0}
     .hero .wrap{grid-template-columns:1fr auto;gap:20px}
-    .hero-mark svg{width:min(28vw,120px)}
-    .sdlc-fold{padding:12px 0 20px}
-    .diagram img{max-height:none}
-    .intro{padding:22px 0 16px}
-    h1{font-size:clamp(24px,6vw,36px);max-width:14ch}
+    .hero-mark svg{width:min(34vw,160px)}
+    .intro{padding:28px 0 16px}
+    h1{font-size:clamp(26px,7.5vw,44px);max-width:12ch}
     section{padding:72px 0}
   }
   @media (max-width:520px){
     .steps{grid-template-columns:1fr}
-    .hero{padding:24px 0 20px}
-    .hero .wrap{grid-template-columns:1fr;gap:16px}
+    .hero{height:auto;min-height:0;max-height:none;padding:32px 0 28px}
+    .hero .wrap{grid-template-columns:1fr;gap:22px}
     .hero-mark{justify-content:flex-start;order:-1}
-    .hero-mark svg{width:min(36vw,96px)}
-    .sdlc-fold{padding:8px 0 16px}
-    .diagram figcaption{font-size:11px;padding:8px 12px}
+    .hero-mark svg{width:min(42vw,132px)}
     .eyebrow{font-size:11px;letter-spacing:.18em;margin-bottom:14px}
     h1{font-size:clamp(24px,8vw,34px);max-width:14ch}
     .cta{flex-direction:column;align-items:stretch}
@@ -144,9 +135,9 @@
       </span>
     </a>
     <ul>
-      <li><a href="#sdlc">Method</a></li>
       <li><a href="#offer">Offer</a></li>
       <li><a href="#believe">Beliefs</a></li>
+      <li><a href="#method">Method</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -182,14 +173,6 @@
       </div>
     </div>
   </div>
-
-  <section id="sdlc" class="sdlc-fold" aria-label="Agentic SDLC">
-    <div class="wrap">
-      <figure class="diagram">
-        <img src="brand/illustrations/agentic-sdlc.svg" width="1280" height="780" alt="Agentic SDLC diagram">
-      </figure>
-    </div>
-  </section>
 
   <section id="offer">
     <div class="wrap">
