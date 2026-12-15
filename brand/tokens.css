@@ -1,0 +1,39 @@
+:root {
+  --color-ink: #0e1714;
+  --color-ink-2: #16231f;
+  --color-paper: #f3efe6;
+  --color-muted: #9fb0a8;
+  --color-line: rgba(243, 239, 230, 0.12);
+  --color-accent: #d9f26b;
+  --color-accent-ink: #1c2a05;
+
+  --background: var(--color-ink);
+  --surface: var(--color-ink-2);
+  --text: var(--color-paper);
+  --text-muted: var(--color-muted);
+  --border: var(--color-line);
+  --action: var(--color-accent);
+  --action-text: var(--color-accent-ink);
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-text: "Inter", system-ui, sans-serif;
+
+  --type-display-size: clamp(40px, 6.4vw, 76px);
+  --type-title-size: clamp(30px, 3.6vw, 44px);
+  --type-body-size: 17px;
+  --type-lede-size: 19px;
+  --type-eyebrow-size: 13px;
+
+  --space-1: 8px;
+  --space-2: 12px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 72px;
+  --space-8: 96px;
+
+  --radius-mark: 14px;
+  --radius-card: 18px;
+  --radius-pill: 999px;
+}
