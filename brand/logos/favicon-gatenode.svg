@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Krakoa Digital">
+  <rect width="32" height="32" rx="8" fill="#1b2a4a"/>
+  <circle cx="15" cy="16" r="8" fill="none" stroke="#2a7f8e" stroke-width="3"/>
+  <circle cx="23" cy="16" r="4" fill="#2a7f8e"/>
+</svg>

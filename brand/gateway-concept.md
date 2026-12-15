@@ -1,16 +1,16 @@
-# Gateway concept
+# Gateway concept (no humans)
 
-Story: an entity walks through the gate into an agentic approach.
+Story: an abstract entity crosses the gateway into an agentic approach.
 
 | Option | Story beat |
 | --- | --- |
-| Walk side | Profile figure steps into the portal |
-| Walk through | Figure comes forward out of the gateway toward the viewer |
-| Walk agents | Senior figure enters; agent nodes follow through the gate |
-| Emergence | Figure halfway out — becoming agentic |
-| To path | Gate → walk → path to production |
-| Favicon | Ring + figure, readable at 16px |
-| Lockup | Gateway mark + kept wordmark |
+| Node | A single agent node exits the ring |
+| Beam | A beam/arrow passes through the living gateway |
+| Swarm | Agent nodes trail through the threshold |
+| Diamond | Geometric form cuts diagonally through the gate |
+| Arrow | The path itself walks through the gate |
+| Favicon | Node-on-ring, clear at 16px |
+| Lockup | Abstract gateway + kept wordmark |
 
-Palette: navy `#1b2a4a`, teal `#2a7f8e`, paper `#f5f7f9`.
-Original marks; not Marvel gate art or alphabet.
+No people, no silhouettes. Palette: navy `#1b2a4a`, teal `#2a7f8e`.
+Original marks; not Marvel gate art.
