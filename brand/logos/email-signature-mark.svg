@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Krakoa Digital mark">
+  <!-- Compact path mark for tight email signatures -->
+  <path d="M14 82 H38 V58 H62 V34 H86 V10" fill="none" stroke="#3182ce" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <circle cx="14" cy="82" r="10" fill="#0c1730"/>
+  <circle cx="86" cy="10" r="10" fill="#0c1730"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-label="Krakoa Digital">
+  <g transform="translate(8,22) scale(1.05)">
+    <path d="M18 78 H38 V58 H58 V38 H78 V18" fill="none" stroke="#3182ce" stroke-width="10" stroke-linecap="round" stroke-linejoin="miter"/>
+    <circle cx="18" cy="78" r="9" fill="#0a0a0a"/>
+    <circle cx="78" cy="18" r="9" fill="#0a0a0a"/>
+  </g>
+  <text x="130" y="78" font-family="Fraunces, Georgia, serif" font-size="56" font-weight="400" fill="#1b2a4a">Krako<tspan font-style="italic">a</tspan></text>
+  <text x="134" y="108" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="8" fill="#3182ce">DIGITAL</text>
+</svg>

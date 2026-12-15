@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Krakoa Digital">
+  <path d="M18 78 H38 V58 H58 V38 H78 V18" fill="none" stroke="#2a7f8e" stroke-width="10" stroke-linecap="round" stroke-linejoin="miter"/>
+  <circle cx="18" cy="78" r="9" fill="#1b2a4a"/>
+  <circle cx="78" cy="18" r="9" fill="#1b2a4a"/>
+</svg>
