@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" role="img" aria-labelledby="title desc">
   <title id="title">Agentic SDLC</title>
-  <desc id="desc">Requirements enter. Agents implement and deploy via CI/CD. QA, pen and performance gates. Issues and outcome signals feedback. Agents monitor production and react. Classifiers escalate to humans. Observe user metrics, success criteria, user feedback and social media listening.</desc>
+  <desc id="desc">Requirements enter. Agents implement and deploy via CI/CD. QA, pen and performance gates. Issues and outcome signals feedback. Agents monitor production and react. Classifiers escalate to humans. Observe user metrics, success criteria, user feedback and social media listening. External tools, practices, methodology and research feed back into the ecosystem autonomously with human approval to improve the Agentic SDLC.</desc>
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#152648"/>
@@ -35,6 +35,9 @@
     </marker>
     <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#e8b86d"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7c6bb5"/>
     </marker>
   </defs>
 
@@ -126,7 +129,43 @@
   <rect x="960" y="444" width="242" height="48" rx="12" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.2"/>
   <text x="1081" y="474" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Social listening</text>
 
-  <!-- Arrows -->
+  <!-- External world research -->
+  <g filter="url(#cardShadow)">
+    <rect x="48" y="548" width="1184" height="118" rx="20" fill="url(#panel)" stroke="#7c6bb5" stroke-width="1.4"/>
+  </g>
+  <text x="80" y="582" fill="#9b8fd0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2.2" font-weight="700">EXTERNAL FEED-IN</text>
+
+  <rect x="80" y="600" width="168" height="44" rx="12" fill="#0c1730" stroke="#7c6bb5" stroke-width="1.2"/>
+  <text x="164" y="628" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Tools</text>
+
+  <rect x="260" y="600" width="168" height="44" rx="12" fill="#0c1730" stroke="#7c6bb5" stroke-width="1.2"/>
+  <text x="344" y="628" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Practices</text>
+
+  <rect x="440" y="600" width="168" height="44" rx="12" fill="#0c1730" stroke="#7c6bb5" stroke-width="1.2"/>
+  <text x="524" y="628" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Methodology</text>
+
+  <rect x="620" y="600" width="168" height="44" rx="12" fill="#0c1730" stroke="#7c6bb5" stroke-width="1.2"/>
+  <text x="704" y="628" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Research</text>
+
+  <!-- Human approval gate (adjacent) -->
+  <g filter="url(#cardShadow)">
+    <rect x="830" y="598" width="172" height="48" rx="14" fill="#1b2a4a" stroke="#f5f7f9" stroke-width="1.4"/>
+  </g>
+  <circle cx="856" cy="622" r="11" fill="url(#humanGrad)"/>
+  <circle cx="856" cy="618" r="3.2" fill="#0c1730"/>
+  <path d="M849 630 C851 625 861 625 863 630" fill="none" stroke="#0c1730" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="876" y="627" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Human approval</text>
+
+  <rect x="1040" y="600" width="160" height="44" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
+  <text x="1120" y="628" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Improve SDLC</text>
+
+  <!-- Flow: research chips -> approval -> improve -> feedback/requirements -->
+  <path d="M788 622 H824" fill="none" stroke="#7c6bb5" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <path d="M1002 622 H1034" fill="none" stroke="#7c6bb5" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <path d="M1200 622 H1220 V500 H137 V346" fill="none" stroke="#7c6bb5" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrowViolet)"/>
+  <text x="1210" y="560" fill="#7c6bb5" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" transform="rotate(90 1210 560)">into loop</text>
+
+  <!-- Main arrows -->
   <path d="M226 176 H262" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
   <path d="M466 176 H502" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
   <path d="M696 176 H732" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
@@ -143,20 +182,22 @@
   <path d="M478 304 H444" fill="none" stroke="#8b9aab" stroke-width="2.2" marker-end="url(#arrowPaper)"/>
   <path d="M585 330 C680 360 740 350 738 320" fill="none" stroke="#3182ce" stroke-width="1.6" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
 
-  <g transform="translate(1196 612) scale(0.36)" opacity=".4" aria-hidden="true">
+  <g transform="translate(1196 720) scale(0.36)" opacity=".4" aria-hidden="true">
     <path d="M14 86 H38 V62 H62 V38 H86 V14" fill="none" stroke="#3182ce" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/>
     <circle cx="14" cy="86" r="10" fill="#0c1730"/>
     <circle cx="86" cy="14" r="10" fill="#0c1730"/>
   </g>
 
-  <g transform="translate(48 600)">
+  <g transform="translate(48 710)">
     <circle cx="6" cy="0" r="5" fill="#3182ce"/>
     <text x="18" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Agent path</text>
     <circle cx="118" cy="0" r="5" fill="#2a7f8e"/>
     <text x="130" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Feedback</text>
     <circle cx="220" cy="0" r="5" fill="#e8b86d"/>
     <text x="232" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Classifier</text>
-    <circle cx="318" cy="0" r="5" fill="#1b2a4a" stroke="#8b9aab" stroke-width="1"/>
-    <text x="330" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Human escalation</text>
+    <circle cx="318" cy="0" r="5" fill="#7c6bb5"/>
+    <text x="330" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">External feed-in</text>
+    <circle cx="468" cy="0" r="5" fill="#1b2a4a" stroke="#8b9aab" stroke-width="1"/>
+    <text x="480" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Human approval</text>
   </g>
 </svg>
