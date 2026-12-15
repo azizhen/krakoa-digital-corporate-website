@@ -45,14 +45,23 @@
   .btn:hover{transform:translateY(-1px)}
   .btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}
 
-  .hero{height:calc(50svh - 36px);min-height:280px;max-height:520px;display:flex;align-items:center;padding:48px 0;position:relative;overflow:hidden;
+  .hero{height:calc(50svh - 36px);min-height:280px;max-height:520px;display:flex;align-items:center;padding:40px 0;position:relative;overflow:hidden;
     background:linear-gradient(90deg,#0a1229 0%,#0c1730 55%,#101c38 100%);width:100%}
-  .hero::after{content:"";position:absolute;right:-12%;top:50%;transform:translateY(-50%);width:min(56vw,520px);height:min(56vw,520px);
-    border-radius:50%;background:radial-gradient(circle,rgba(49,130,206,.20) 0%,rgba(42,127,142,.10) 38%,transparent 68%);pointer-events:none}
-  .hero .wrap{position:relative;z-index:1;width:100%}
-  .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.22em;color:#7a9eaa;margin-bottom:18px;font-weight:500}
-  h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,5.2vw,64px);line-height:1.08;letter-spacing:-.02em;max-width:16ch;color:#fff}
+  .hero::after{content:"";position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:min(52vw,480px);height:min(52vw,480px);
+    border-radius:50%;background:radial-gradient(circle,rgba(49,130,206,.22) 0%,rgba(42,127,142,.12) 38%,transparent 68%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(24px,4vw,56px)}
+  .hero-copy{min-width:0}
+  .hero-mark{display:flex;align-items:center;justify-content:flex-end;min-width:0}
+  .hero-mark svg{width:min(100%,340px);height:auto;aspect-ratio:1;filter:drop-shadow(0 18px 40px rgba(49,130,206,.28));
+    animation:mark-rise .9s ease-out both}
+  .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.22em;color:#7a9eaa;margin-bottom:18px;font-weight:500;
+    animation:copy-in .7s ease-out both}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,5.2vw,64px);line-height:1.08;letter-spacing:-.02em;max-width:16ch;color:#fff;
+    animation:copy-in .7s ease-out .08s both}
   h1 em{font-style:italic;color:var(--accent)}
+  @keyframes mark-rise{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
+  @keyframes copy-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.hero-mark svg,.eyebrow,h1{animation:none}}
   .intro{padding:40px 0 24px}
   .lede{max-width:46em;color:var(--muted);font-size:clamp(16px,2.2vw,19px);margin:0}
   .lede + .lede{margin-top:16px}
@@ -95,14 +104,19 @@
     .sec-head,.about{grid-template-columns:1fr;gap:20px}
     .services{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr 1fr}
-    .hero{height:calc(48svh - 36px);min-height:240px;max-height:420px;padding:36px 0}
+    .hero{height:calc(48svh - 36px);min-height:260px;max-height:440px;padding:28px 0}
+    .hero .wrap{grid-template-columns:1fr auto;gap:20px}
+    .hero-mark svg{width:min(34vw,160px)}
     .intro{padding:28px 0 16px}
     h1{font-size:clamp(26px,7.5vw,44px);max-width:12ch}
     section{padding:72px 0}
   }
   @media (max-width:520px){
     .steps{grid-template-columns:1fr}
-    .hero{height:auto;min-height:220px;max-height:none;padding:40px 0 36px}
+    .hero{height:auto;min-height:0;max-height:none;padding:32px 0 28px}
+    .hero .wrap{grid-template-columns:1fr;gap:22px}
+    .hero-mark{justify-content:flex-start;order:-1}
+    .hero-mark svg{width:min(42vw,132px)}
     .eyebrow{font-size:11px;letter-spacing:.18em;margin-bottom:14px}
     h1{font-size:clamp(24px,8vw,34px);max-width:14ch}
     .cta{flex-direction:column;align-items:stretch}
@@ -134,8 +148,17 @@
 <main id="top">
   <div class="hero" role="banner" aria-label="Krakoa Digital hero">
     <div class="wrap">
-      <p class="eyebrow">Krakoa Digital</p>
-      <h1>The agentic path to <em>launch</em>, and beyond.</h1>
+      <div class="hero-copy">
+        <p class="eyebrow">Krakoa Digital</p>
+        <h1>The agentic path to <em>launch</em>, and beyond.</h1>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <svg viewBox="0 0 100 100" role="img" focusable="false">
+          <path d="M14 86 H38 V62 H62 V38 H86 V14" fill="none" stroke="#3182ce" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/>
+          <circle cx="14" cy="86" r="10" fill="#f5f7f9"/>
+          <circle cx="86" cy="14" r="10" fill="#f5f7f9"/>
+        </svg>
+      </div>
     </div>
   </div>
 
