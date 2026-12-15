@@ -92,6 +92,10 @@
   .facts dl{display:grid;grid-template-columns:auto 1fr;gap:14px 24px;font-size:15px}
   .facts dt{color:var(--muted)}
 
+  .diagram{margin:0 0 56px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#0a1229}
+  .diagram img,.diagram object{display:block;width:100%;height:auto}
+  .diagram figcaption{padding:14px 18px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+
   .contact{text-align:center;padding:120px 0}
   .contact h2{font-size:clamp(36px,5vw,60px);max-width:16ch;margin:0 auto 20px}
   .contact p{color:var(--muted);margin-bottom:36px}
@@ -230,6 +234,10 @@
         <h2>Agentic Methodology, from day one</h2>
         <p>Agents, pipeline, security, monitoring and compliance controls are in place on day one. Keeping that method current as the tools change is our job.</p>
       </div>
+      <figure class="diagram">
+        <img src="brand/illustrations/agentic-sdlc.svg" width="1280" height="920" alt="Agentic SDLC: requirements to agents implement and CI/CD deploy, through QA pen and performance gates, production monitoring, incident response, classifier-based human escalation, plus observation of user metrics, feature success criteria, user feedback and social media listening feeding back into the loop">
+        <figcaption>Requirements → implement → CI/CD deploy → QA / pen / perf gates → prod monitor &amp; react → observe user metrics, success criteria, feedback and social listening → signals and issues re-enter → classifiers escalate to humans.</figcaption>
+      </figure>
       <div class="services">
         <div class="card"><div class="num">Now</div><h3>Nobody waits</h3><p>An agent picks up each request at once. Routine changes ship. Anything of consequence goes to a senior architect.</p></div>
         <div class="card"><div class="num">Cost</div><h3>Running costs fall</h3><p>We keep finding low-cost ways to run your system, and we build instead of renting when it pays.</p></div>
