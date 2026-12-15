@@ -1,19 +1,21 @@
 :root {
-  --color-ink: #0e1714;
-  --color-ink-2: #16231f;
+  --color-blue: #1a4a8a;
+  --color-gold: #e8b923;
+  --color-ink: #0c1730;
+  --color-ink-2: #152648;
   --color-paper: #f3efe6;
-  --color-muted: #9fb0a8;
+  --color-muted: #9aa8be;
   --color-line: rgba(243, 239, 230, 0.12);
-  --color-accent: #d9f26b;
-  --color-accent-ink: #1c2a05;
+  --color-accent: var(--color-gold);
+  --color-accent-ink: var(--color-blue);
 
   --background: var(--color-ink);
   --surface: var(--color-ink-2);
   --text: var(--color-paper);
   --text-muted: var(--color-muted);
   --border: var(--color-line);
-  --action: var(--color-accent);
-  --action-text: var(--color-accent-ink);
+  --action: var(--color-gold);
+  --action-text: var(--color-blue);
 
   --font-display: "Fraunces", Georgia, serif;
   --font-text: "Inter", system-ui, sans-serif;
