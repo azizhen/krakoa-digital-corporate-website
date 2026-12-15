@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="Krakoa Digital">
+  <!-- Email signature lockup: transparent, dark type for light mail clients -->
+  <g transform="translate(4,10)">
+    <path d="M12 68 H32 V48 H52 V28 H72 V8" fill="none" stroke="#3182ce" stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <circle cx="12" cy="68" r="8" fill="#0c1730"/>
+    <circle cx="72" cy="8" r="8" fill="#0c1730"/>
+  </g>
+  <text x="108" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="400" fill="#0c1730">Krako<tspan font-style="italic">a</tspan></text>
+  <text x="110" y="76" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="6.5" fill="#2a7f8e">DIGITAL</text>
+</svg>
