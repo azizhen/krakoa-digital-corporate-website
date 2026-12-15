@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krakoa Digital | Agentic Software Delivery, Cape Town</title>
+<meta name="description" content="Krakoa Digital helps software teams adopt AI coding agents and deliver faster with agentic, accelerated development, with the guardrails to keep quality and security high.">
+<link rel="canonical" href="https://krakoadigital.co.za/">
+<meta property="og:title" content="Krakoa Digital | Agentic Software Delivery">
+<meta property="og:description" content="Bring AI coding agents into how your team builds and ships software.">
+<meta property="og:url" content="https://krakoadigital.co.za/">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Krakoa Digital","legalName":"Krakoa Digital (Pty) Ltd","url":"https://krakoadigital.co.za/","address":{"@type":"PostalAddress","addressLocality":"Cape Town","addressRegion":"Western Cape","addressCountry":"ZA"},"areaServed":"Worldwide","description":"Agentic, AI-driven software development and accelerated delivery consulting."}
+</script>
+<style>
+  :root{
+    --ink:#0e1714; --ink-2:#16231f; --paper:#f3efe6; --muted:#9fb0a8;
+    --line:rgba(243,239,230,.12); --accent:#d9f26b; --accent-ink:#1c2a05;
+    --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  header{position:sticky;top:0;z-index:10;background:rgba(14,23,20,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em}
+  .brand svg{width:28px;height:28px}
+  .nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
+  .nav ul a{text-decoration:none;color:var(--muted)}
+  .nav ul a:hover{color:var(--paper)}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:15px;transition:transform .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}
+
+  .hero{padding:120px 0 96px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-180px;top:-120px;width:620px;height:620px;border-radius:50%;
+    background:radial-gradient(circle at 35% 35%,rgba(217,242,107,.18),transparent 60%);pointer-events:none}
+  .eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);margin-bottom:22px}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6.4vw,76px);line-height:1.04;letter-spacing:-.02em;max-width:14ch}
+  h1 em{font-style:italic;color:var(--accent)}
+  .lede{max-width:56ch;color:var(--muted);font-size:19px;margin:28px 0 40px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+
+  section{padding:96px 0;border-top:1px solid var(--line)}
+  .sec-head{display:grid;grid-template-columns:1fr 2fr;gap:48px;margin-bottom:56px}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.01em}
+  .sec-head p{color:var(--muted);max-width:60ch;align-self:end}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .card{background:var(--ink);padding:36px 30px 40px}
+  .num{font-family:var(--serif);color:var(--accent);font-size:15px;margin-bottom:28px}
+  .card h3{font-size:21px;font-weight:600;margin-bottom:12px}
+  .card p{color:var(--muted);font-size:16px;margin-bottom:18px}
+  .card ul{list-style:none;font-size:15px}
+  .card li{padding:7px 0;border-top:1px solid var(--line)}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+  .step{padding-top:20px;border-top:2px solid var(--accent)}
+  .step h3{font-size:18px;font-weight:600;margin:6px 0 8px}
+  .step p{color:var(--muted);font-size:15px}
+  .step small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .about p{color:var(--muted);margin-bottom:18px}
+  .facts{background:var(--ink-2);border:1px solid var(--line);border-radius:18px;padding:32px}
+  .facts dl{display:grid;grid-template-columns:auto 1fr;gap:14px 24px;font-size:15px}
+  .facts dt{color:var(--muted)}
+
+  .contact{text-align:center;padding:120px 0}
+  .contact h2{font-size:clamp(36px,5vw,60px);max-width:18ch;margin:0 auto 20px}
+  .contact p{color:var(--muted);margin-bottom:36px}
+
+  footer{border-top:1px solid var(--line);padding:32px 0;font-size:13px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  @media (max-width:860px){
+    .nav ul{display:none}
+    .sec-head,.about{grid-template-columns:1fr;gap:20px}
+    .services{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .hero{padding:80px 0 72px}
+    section{padding:72px 0}
+  }
+  @media (max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Krakoa Digital home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#d9f26b"/><path d="M10 8v16M10 16l9-8M13.5 13l6.5 11" stroke="#1c2a05" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      Krakoa Digital
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#why">Why agentic</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Agentic software delivery · Cape Town</p>
+      <h1>Ship software faster with <em>AI agents</em> on your team.</h1>
+      <p class="lede">Krakoa Digital helps engineering teams put AI coding agents to work across the whole delivery lifecycle, from planning and coding to testing and release. You get the speed of agentic development with the review, security and quality controls that production software needs.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Book a conversation</a>
+        <a class="btn ghost" href="#services">See services</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What we do</h2>
+        <p>Hands-on, senior help. We work inside your repositories and your backlog, not from a slide deck.</p>
+      </div>
+      <div class="services">
+        <div class="card">
+          <div class="num">01</div>
+          <h3>Agentic adoption</h3>
+          <p>Get your team productive with AI coding agents, safely.</p>
+          <ul>
+            <li>Readiness assessment and tool selection</li>
+            <li>Repo, docs and test setup agents can use</li>
+            <li>Agent workflows for your SDLC</li>
+            <li>Hands-on team coaching</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="num">02</div>
+          <h3>Accelerated delivery</h3>
+          <p>We build with agents, so you see results in weeks.</p>
+          <ul>
+            <li>Prototypes and MVPs</li>
+            <li>Web, mobile and TV apps</li>
+            <li>Legacy modernisation and migrations</li>
+            <li>Test coverage and refactoring at scale</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="num">03</div>
+          <h3>Guardrails &amp; governance</h3>
+          <p>Speed that holds up under review, audit and production load.</p>
+          <ul>
+            <li>Human review and approval gates</li>
+            <li>Security, secrets and IP policies</li>
+            <li>CI/CD checks for agent-written code</li>
+            <li>Measuring impact: cycle time, quality</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How we work</h2>
+        <p>Start small and prove it on real work, then scale what works. No big-bang transformation programmes.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><small>Step 1</small><h3>Assess</h3><p>We review your codebase, tooling, team and risks to find where agents help most.</p></div>
+        <div class="step"><small>Step 2</small><h3>Pilot</h3><p>One team, one real backlog. Agents do actual work under clear guardrails.</p></div>
+        <div class="step"><small>Step 3</small><h3>Measure</h3><p>We compare cycle time, quality and cost against your baseline, honestly.</p></div>
+        <div class="step"><small>Step 4</small><h3>Scale</h3><p>Playbooks, standards and training so every team can work this way.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Why agentic, and why now</h2>
+        <p>AI agents can now plan, write, test and fix code across a whole repository. Teams that use them well spend less time on repetitive work and more on product decisions. Teams that adopt them without structure tend to get messy code and security gaps instead.</p>
+      </div>
+      <div class="services">
+        <div class="card"><div class="num">Faster</div><h3>Shorter cycle times</h3><p>Agents take on scaffolding, tests, migrations and fixes, so engineers focus on design and review.</p></div>
+        <div class="card"><div class="num">Safer</div><h3>Built-in guardrails</h3><p>Every change is reviewed, tested and traceable. Agents work inside your rules.</p></div>
+        <div class="card"><div class="num">Yours</div><h3>Your team owns it</h3><p>We leave behind skills, playbooks and tooling, not a dependency on us.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2 style="margin-bottom:24px">About Krakoa Digital</h2>
+        <p>Krakoa Digital is a Cape Town software consultancy focused on agentic development: using AI agents to deliver software faster without lowering the bar on quality.</p>
+        <p>Our background is in building and running production platforms, including streaming services across web, mobile and smart TVs. We use agentic workflows on our own delivery work every day, and bring that practice to your team.</p>
+      </div>
+      <div class="facts">
+        <dl>
+          <dt>Based in</dt><dd>Cape Town, South Africa</dd>
+          <dt>Works with</dt><dd>Clients worldwide, remote-first</dd>
+          <dt>Focus</dt><dd>Agentic and accelerated software delivery</dd>
+          <dt>Engagements</dt><dd>Assessments, pilots, delivery projects, retainers</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Ready to see what agents can do for your team?</h2>
+      <p>Tell us what you are building. We will suggest a small pilot to prove it on real work.</p>
+      <!-- Replace the address below with your contact email -->
+      <a class="btn" href="mailto:CONTACT_EMAIL?subject=Enquiry%20via%20krakoadigital.co.za">Email us</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Krakoa Digital (Pty) Ltd · Reg. no. 2026/944196/07</span>
+    <span>Pinelands, Cape Town, Western Cape</span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
