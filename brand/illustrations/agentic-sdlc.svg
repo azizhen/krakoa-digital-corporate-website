@@ -3,140 +3,140 @@
   <desc id="desc">Requirements enter. Agents implement and deploy via CI/CD. QA, pen and performance gates. Issues and outcome signals feedback. Agents monitor production and react. Classifiers escalate to humans. Observe user metrics, success criteria, user feedback and social media listening. Outside-in intelligence — tools, practices, methodology and research — enters with human approval to improve the Agentic SDLC.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#3182ce"/>
+      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#5aa3e0"/>
     </marker>
     <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#2a7f8e"/>
+      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#3d9aa8"/>
     </marker>
     <marker id="arrowPaper" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#5a6d82"/>
+      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#8b9aab"/>
     </marker>
     <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#c9922e"/>
+      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#d4a84b"/>
     </marker>
     <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#6b5ea8"/>
+      <path d="M0 1.5 L8 5 L0 8.5 z" fill="#8b7ec8"/>
     </marker>
   </defs>
 
-  <text x="48" y="36" fill="#2a7f8e" font-family="Helvetica,Arial,sans-serif" font-size="12" letter-spacing="2.5" font-weight="600">KRAKOA DIGITAL · AGENTIC METHODOLOGY</text>
-  <text x="48" y="72" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="700">Agentic SDLC</text>
+  <text x="48" y="36" fill="#3d9aa8" font-family="Helvetica,Arial,sans-serif" font-size="12" letter-spacing="2.5" font-weight="600">KRAKOA DIGITAL · AGENTIC METHODOLOGY</text>
+  <text x="48" y="72" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="700">Agentic SDLC</text>
 
   <!-- 1 Requirements -->
-  <rect x="48" y="140" width="178" height="64" rx="10" fill="#0c1730" stroke="#3182ce" stroke-width="1.5"/>
+  <rect x="48" y="140" width="178" height="64" rx="10" fill="#152648" stroke="#3182ce" stroke-width="1.5"/>
   <circle cx="76" cy="172" r="11" fill="#3182ce"/>
-  <text x="76" y="176" text-anchor="middle" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">1</text>
-  <text x="98" y="177" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Requirements</text>
+  <text x="76" y="176" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">1</text>
+  <text x="98" y="177" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Requirements</text>
 
   <!-- 2 Implement -->
-  <rect x="268" y="140" width="198" height="64" rx="10" fill="#0c1730" stroke="#3182ce" stroke-width="1.5"/>
+  <rect x="268" y="140" width="198" height="64" rx="10" fill="#152648" stroke="#3182ce" stroke-width="1.5"/>
   <circle cx="296" cy="172" r="11" fill="#3182ce"/>
-  <text x="296" y="176" text-anchor="middle" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">2</text>
-  <text x="318" y="177" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Agents implement</text>
+  <text x="296" y="176" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">2</text>
+  <text x="318" y="177" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Agents implement</text>
 
   <!-- 3 Deploy -->
-  <rect x="508" y="140" width="188" height="64" rx="10" fill="#0c1730" stroke="#3182ce" stroke-width="1.5"/>
+  <rect x="508" y="140" width="188" height="64" rx="10" fill="#152648" stroke="#3182ce" stroke-width="1.5"/>
   <circle cx="536" cy="172" r="11" fill="#3182ce"/>
-  <text x="536" y="176" text-anchor="middle" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">3</text>
-  <text x="558" y="177" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Agents deploy</text>
+  <text x="536" y="176" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">3</text>
+  <text x="558" y="177" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Agents deploy</text>
 
   <!-- Quality gates -->
-  <rect x="738" y="118" width="494" height="108" rx="10" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.5"/>
-  <text x="766" y="146" fill="#2a7f8e" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" font-weight="700">QUALITY GATES</text>
-  <rect x="766" y="160" width="132" height="44" rx="8" fill="#ffffff" stroke="#3182ce" stroke-width="1.25"/>
-  <text x="832" y="188" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">QA gates</text>
-  <rect x="910" y="160" width="132" height="44" rx="8" fill="#ffffff" stroke="#3182ce" stroke-width="1.25"/>
-  <text x="976" y="188" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Pen test</text>
-  <rect x="1054" y="160" width="150" height="44" rx="8" fill="#ffffff" stroke="#2a7f8e" stroke-width="1.25"/>
-  <text x="1129" y="188" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Perf test</text>
+  <rect x="738" y="118" width="494" height="108" rx="10" fill="#152648" stroke="#2a7f8e" stroke-width="1.5"/>
+  <text x="766" y="146" fill="#3d9aa8" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" font-weight="700">QUALITY GATES</text>
+  <rect x="766" y="160" width="132" height="44" rx="8" fill="#0c1730" stroke="#3182ce" stroke-width="1.25"/>
+  <text x="832" y="188" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">QA gates</text>
+  <rect x="910" y="160" width="132" height="44" rx="8" fill="#0c1730" stroke="#3182ce" stroke-width="1.25"/>
+  <text x="976" y="188" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Pen test</text>
+  <rect x="1054" y="160" width="150" height="44" rx="8" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.25"/>
+  <text x="1129" y="188" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Perf test</text>
 
   <!-- Production -->
-  <rect x="738" y="268" width="494" height="64" rx="10" fill="#0c1730" stroke="#3182ce" stroke-width="1.5"/>
-  <text x="766" y="307" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Agents monitor &amp; react</text>
+  <rect x="738" y="268" width="494" height="64" rx="10" fill="#152648" stroke="#3182ce" stroke-width="1.5"/>
+  <text x="766" y="307" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Agents monitor &amp; react</text>
 
   <!-- Feedback -->
-  <rect x="48" y="268" width="178" height="64" rx="10" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.5"/>
-  <text x="137" y="307" text-anchor="middle" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Feedback</text>
+  <rect x="48" y="268" width="178" height="64" rx="10" fill="#152648" stroke="#2a7f8e" stroke-width="1.5"/>
+  <text x="137" y="307" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Feedback</text>
 
   <!-- Escalate -->
-  <rect x="250" y="276" width="188" height="48" rx="8" fill="#ffffff" stroke="#0c1730" stroke-width="1.5"/>
-  <circle cx="276" cy="300" r="10" fill="#0c1730"/>
-  <circle cx="276" cy="297" r="3" fill="#ffffff"/>
-  <path d="M269 308 C271 303 281 303 283 308" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
-  <text x="296" y="305" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Escalate to humans</text>
+  <rect x="250" y="276" width="188" height="48" rx="8" fill="#1b2a4a" stroke="#c9d4e3" stroke-width="1.5"/>
+  <circle cx="276" cy="300" r="10" fill="#c9d4e3"/>
+  <circle cx="276" cy="297" r="3" fill="#0c1730"/>
+  <path d="M269 308 C271 303 281 303 283 308" fill="none" stroke="#0c1730" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="296" y="305" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Escalate to humans</text>
 
   <!-- Classifier -->
-  <path d="M478 300 L545 258 L612 300 L545 342 Z" fill="#ffffff" stroke="#c9922e" stroke-width="1.75"/>
-  <text x="545" y="296" text-anchor="middle" fill="#c9922e" font-family="Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1" font-weight="700">CLASSIFIER</text>
-  <text x="545" y="314" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Route by risk</text>
+  <path d="M478 300 L545 258 L612 300 L545 342 Z" fill="#1b2a4a" stroke="#d4a84b" stroke-width="1.75"/>
+  <text x="545" y="296" text-anchor="middle" fill="#d4a84b" font-family="Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1" font-weight="700">CLASSIFIER</text>
+  <text x="545" y="314" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Route by risk</text>
 
   <!-- Observe & learn -->
-  <rect x="250" y="388" width="982" height="120" rx="10" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.5"/>
-  <text x="282" y="420" fill="#2a7f8e" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" font-weight="700">OBSERVE &amp; LEARN</text>
-  <rect x="282" y="440" width="210" height="44" rx="8" fill="#ffffff" stroke="#3182ce" stroke-width="1.25"/>
-  <text x="387" y="468" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">User metrics</text>
-  <rect x="508" y="440" width="210" height="44" rx="8" fill="#ffffff" stroke="#3182ce" stroke-width="1.25"/>
-  <text x="613" y="468" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Success criteria</text>
-  <rect x="734" y="440" width="210" height="44" rx="8" fill="#ffffff" stroke="#2a7f8e" stroke-width="1.25"/>
-  <text x="839" y="468" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">User feedback</text>
-  <rect x="960" y="440" width="242" height="44" rx="8" fill="#ffffff" stroke="#2a7f8e" stroke-width="1.25"/>
-  <text x="1081" y="468" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Social listening</text>
+  <rect x="250" y="388" width="982" height="120" rx="10" fill="#152648" stroke="#2a7f8e" stroke-width="1.5"/>
+  <text x="282" y="420" fill="#3d9aa8" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" font-weight="700">OBSERVE &amp; LEARN</text>
+  <rect x="282" y="440" width="210" height="44" rx="8" fill="#0c1730" stroke="#3182ce" stroke-width="1.25"/>
+  <text x="387" y="468" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">User metrics</text>
+  <rect x="508" y="440" width="210" height="44" rx="8" fill="#0c1730" stroke="#3182ce" stroke-width="1.25"/>
+  <text x="613" y="468" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Success criteria</text>
+  <rect x="734" y="440" width="210" height="44" rx="8" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.25"/>
+  <text x="839" y="468" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">User feedback</text>
+  <rect x="960" y="440" width="242" height="44" rx="8" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.25"/>
+  <text x="1081" y="468" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Social listening</text>
 
   <!-- Outside-in intelligence -->
-  <rect x="48" y="548" width="1184" height="110" rx="10" fill="#0c1730" stroke="#6b5ea8" stroke-width="1.5"/>
-  <text x="80" y="580" fill="#6b5ea8" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" font-weight="700">OUTSIDE-IN INTELLIGENCE</text>
-  <rect x="80" y="596" width="168" height="40" rx="8" fill="#ffffff" stroke="#6b5ea8" stroke-width="1.25"/>
-  <text x="164" y="622" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Tools</text>
-  <rect x="260" y="596" width="168" height="40" rx="8" fill="#ffffff" stroke="#6b5ea8" stroke-width="1.25"/>
-  <text x="344" y="622" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Practices</text>
-  <rect x="440" y="596" width="168" height="40" rx="8" fill="#ffffff" stroke="#6b5ea8" stroke-width="1.25"/>
-  <text x="524" y="622" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Methodology</text>
-  <rect x="620" y="596" width="168" height="40" rx="8" fill="#ffffff" stroke="#6b5ea8" stroke-width="1.25"/>
-  <text x="704" y="622" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Research</text>
+  <rect x="48" y="548" width="1184" height="110" rx="10" fill="#152648" stroke="#6b5ea8" stroke-width="1.5"/>
+  <text x="80" y="580" fill="#8b7ec8" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" font-weight="700">OUTSIDE-IN INTELLIGENCE</text>
+  <rect x="80" y="596" width="168" height="40" rx="8" fill="#0c1730" stroke="#6b5ea8" stroke-width="1.25"/>
+  <text x="164" y="622" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Tools</text>
+  <rect x="260" y="596" width="168" height="40" rx="8" fill="#0c1730" stroke="#6b5ea8" stroke-width="1.25"/>
+  <text x="344" y="622" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Practices</text>
+  <rect x="440" y="596" width="168" height="40" rx="8" fill="#0c1730" stroke="#6b5ea8" stroke-width="1.25"/>
+  <text x="524" y="622" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Methodology</text>
+  <rect x="620" y="596" width="168" height="40" rx="8" fill="#0c1730" stroke="#6b5ea8" stroke-width="1.25"/>
+  <text x="704" y="622" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Research</text>
 
-  <rect x="830" y="594" width="172" height="44" rx="8" fill="#ffffff" stroke="#0c1730" stroke-width="1.5"/>
-  <circle cx="854" cy="616" r="9" fill="#0c1730"/>
-  <circle cx="854" cy="613" r="2.8" fill="#ffffff"/>
-  <path d="M848 623 C850 619 858 619 860 623" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
-  <text x="872" y="621" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Human approval</text>
+  <rect x="830" y="594" width="172" height="44" rx="8" fill="#1b2a4a" stroke="#c9d4e3" stroke-width="1.5"/>
+  <circle cx="854" cy="616" r="9" fill="#c9d4e3"/>
+  <circle cx="854" cy="613" r="2.8" fill="#0c1730"/>
+  <path d="M848 623 C850 619 858 619 860 623" fill="none" stroke="#0c1730" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="872" y="621" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Human approval</text>
 
-  <rect x="1040" y="596" width="160" height="40" rx="8" fill="#ffffff" stroke="#3182ce" stroke-width="1.25"/>
-  <text x="1120" y="622" text-anchor="middle" fill="#0c1730" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Improve SDLC</text>
+  <rect x="1040" y="596" width="160" height="40" rx="8" fill="#0c1730" stroke="#3182ce" stroke-width="1.25"/>
+  <text x="1120" y="622" text-anchor="middle" fill="#f5f7f9" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Improve SDLC</text>
 
   <!-- Outside-in flow -->
-  <path d="M788 616 H824" fill="none" stroke="#6b5ea8" stroke-width="1.75" marker-end="url(#arrowViolet)"/>
-  <path d="M1002 616 H1034" fill="none" stroke="#6b5ea8" stroke-width="1.75" marker-end="url(#arrowViolet)"/>
-  <path d="M1200 616 H1220 V500 H137 V338" fill="none" stroke="#6b5ea8" stroke-width="1.75" stroke-dasharray="5 5" marker-end="url(#arrowViolet)"/>
-  <text x="1210" y="560" fill="#6b5ea8" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" transform="rotate(90 1210 560)">into loop</text>
+  <path d="M788 616 H824" fill="none" stroke="#8b7ec8" stroke-width="1.75" marker-end="url(#arrowViolet)"/>
+  <path d="M1002 616 H1034" fill="none" stroke="#8b7ec8" stroke-width="1.75" marker-end="url(#arrowViolet)"/>
+  <path d="M1200 616 H1220 V500 H137 V338" fill="none" stroke="#8b7ec8" stroke-width="1.75" stroke-dasharray="5 5" marker-end="url(#arrowViolet)"/>
+  <text x="1210" y="560" fill="#8b7ec8" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" transform="rotate(90 1210 560)">into loop</text>
 
   <!-- Main arrows -->
-  <path d="M226 172 H262" fill="none" stroke="#3182ce" stroke-width="1.75" marker-end="url(#arrow)"/>
-  <path d="M466 172 H502" fill="none" stroke="#3182ce" stroke-width="1.75" marker-end="url(#arrow)"/>
-  <path d="M696 172 H732" fill="none" stroke="#3182ce" stroke-width="1.75" marker-end="url(#arrow)"/>
-  <path d="M985 226 V262" fill="none" stroke="#3182ce" stroke-width="1.75" marker-end="url(#arrow)"/>
-  <path d="M985 332 V382" fill="none" stroke="#2a7f8e" stroke-width="1.75" marker-end="url(#arrowTeal)"/>
+  <path d="M226 172 H262" fill="none" stroke="#5aa3e0" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M466 172 H502" fill="none" stroke="#5aa3e0" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M696 172 H732" fill="none" stroke="#5aa3e0" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M985 226 V262" fill="none" stroke="#5aa3e0" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M985 332 V382" fill="none" stroke="#3d9aa8" stroke-width="1.75" marker-end="url(#arrowTeal)"/>
 
-  <path d="M738 204 H660 V232 H137 V262" fill="none" stroke="#2a7f8e" stroke-width="1.75" stroke-dasharray="5 5" marker-end="url(#arrowTeal)"/>
-  <text x="668" y="224" fill="#2a7f8e" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600">issues</text>
+  <path d="M738 204 H660 V232 H137 V262" fill="none" stroke="#3d9aa8" stroke-width="1.75" stroke-dasharray="5 5" marker-end="url(#arrowTeal)"/>
+  <text x="668" y="224" fill="#3d9aa8" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600">issues</text>
 
-  <path d="M250 454 H137 V338" fill="none" stroke="#2a7f8e" stroke-width="1.75" marker-end="url(#arrowTeal)"/>
-  <path d="M137 268 V210" fill="none" stroke="#2a7f8e" stroke-width="1.75" marker-end="url(#arrowTeal)"/>
+  <path d="M250 454 H137 V338" fill="none" stroke="#3d9aa8" stroke-width="1.75" marker-end="url(#arrowTeal)"/>
+  <path d="M137 268 V210" fill="none" stroke="#3d9aa8" stroke-width="1.75" marker-end="url(#arrowTeal)"/>
 
-  <path d="M738 300 H618" fill="none" stroke="#c9922e" stroke-width="1.75" marker-end="url(#arrowWarn)"/>
-  <path d="M478 300 H444" fill="none" stroke="#5a6d82" stroke-width="1.75" marker-end="url(#arrowPaper)"/>
-  <path d="M585 326 C680 356 740 346 738 316" fill="none" stroke="#3182ce" stroke-width="1.5" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+  <path d="M738 300 H618" fill="none" stroke="#d4a84b" stroke-width="1.75" marker-end="url(#arrowWarn)"/>
+  <path d="M478 300 H444" fill="none" stroke="#8b9aab" stroke-width="1.75" marker-end="url(#arrowPaper)"/>
+  <path d="M585 326 C680 356 740 346 738 316" fill="none" stroke="#5aa3e0" stroke-width="1.5" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
 
   <!-- Legend -->
   <g transform="translate(48 710)">
-    <circle cx="6" cy="0" r="4.5" fill="#3182ce"/>
-    <text x="16" y="4" fill="#5a6d82" font-family="Helvetica,Arial,sans-serif" font-size="12">Agent path</text>
-    <circle cx="116" cy="0" r="4.5" fill="#2a7f8e"/>
-    <text x="126" y="4" fill="#5a6d82" font-family="Helvetica,Arial,sans-serif" font-size="12">Feedback</text>
-    <circle cx="210" cy="0" r="4.5" fill="#c9922e"/>
-    <text x="220" y="4" fill="#5a6d82" font-family="Helvetica,Arial,sans-serif" font-size="12">Classifier</text>
-    <circle cx="306" cy="0" r="4.5" fill="#6b5ea8"/>
-    <text x="316" y="4" fill="#5a6d82" font-family="Helvetica,Arial,sans-serif" font-size="12">Outside-in intelligence</text>
-    <circle cx="486" cy="0" r="4.5" fill="#ffffff" stroke="#0c1730" stroke-width="1.25"/>
-    <text x="496" y="4" fill="#5a6d82" font-family="Helvetica,Arial,sans-serif" font-size="12">Human approval</text>
+    <circle cx="6" cy="0" r="4.5" fill="#5aa3e0"/>
+    <text x="16" y="4" fill="#8b9aab" font-family="Helvetica,Arial,sans-serif" font-size="12">Agent path</text>
+    <circle cx="116" cy="0" r="4.5" fill="#3d9aa8"/>
+    <text x="126" y="4" fill="#8b9aab" font-family="Helvetica,Arial,sans-serif" font-size="12">Feedback</text>
+    <circle cx="210" cy="0" r="4.5" fill="#d4a84b"/>
+    <text x="220" y="4" fill="#8b9aab" font-family="Helvetica,Arial,sans-serif" font-size="12">Classifier</text>
+    <circle cx="306" cy="0" r="4.5" fill="#8b7ec8"/>
+    <text x="316" y="4" fill="#8b9aab" font-family="Helvetica,Arial,sans-serif" font-size="12">Outside-in intelligence</text>
+    <circle cx="486" cy="0" r="4.5" fill="#1b2a4a" stroke="#c9d4e3" stroke-width="1.25"/>
+    <text x="496" y="4" fill="#8b9aab" font-family="Helvetica,Arial,sans-serif" font-size="12">Human approval</text>
   </g>
 </svg>
