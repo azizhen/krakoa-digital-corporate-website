@@ -11,8 +11,9 @@
 <style>
   :root{--ink:#0c1730;--ink-2:#152648;--paper:#f5f7f9;--muted:#8b9aab;--line:rgba(245,247,249,.12);--accent:#2563a8;--accent-2:#6db3c4;--serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,sans-serif}
   *{box-sizing:border-box;margin:0;padding:0}
+  html,body{overflow-x:clip}
   body{background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:17px;line-height:1.65}
-  .wrap{max-width:720px;margin:0 auto;padding:48px 24px 80px}
+  main{max-width:720px;margin:0 auto;padding:48px 24px 80px}
   a{color:var(--accent-2)}
   h1{font-family:var(--serif);font-weight:400;font-size:clamp(32px,5vw,44px);margin-bottom:8px}
   .meta{color:var(--muted);font-size:14px;margin-bottom:32px}
@@ -23,7 +24,7 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+<main id="main-content">
   <h1>Privacy notice</h1>
   <p class="meta">Krakoa Digital (Pty) Ltd · Cape Town, South Africa · Reg. 2026/944196/07</p>
 
@@ -35,7 +36,7 @@
   <h2>What we collect</h2>
   <ul>
     <li><strong style="color:var(--paper)">Enquiries.</strong> If you email us or use the contact form, your email client sends the details you choose (such as name, email address, organisation, and message). We do not store form submissions on this website.</li>
-    <li><strong style="color:var(--paper)">Analytics.</strong> We may use <strong style="color:var(--paper)">Cloudflare Web Analytics</strong> on this site. Cloudflare provides aggregated, privacy-oriented usage metrics (such as page views and referrers) without using third-party advertising cookies. See Cloudflare&rsquo;s documentation for how they process data as a processor.</li>
+    <li><strong style="color:var(--paper)">Analytics.</strong> If <strong style="color:var(--paper)">Cloudflare Web Analytics</strong> is enabled on our zone, Cloudflare automatically injects its beacon script at the edge when pages are served. This repository does not include that script. When active, Cloudflare provides aggregated, privacy-oriented usage metrics (such as page views and referrers) without third-party advertising cookies. See Cloudflare&rsquo;s documentation for how they process data as a processor.</li>
     <li><strong style="color:var(--paper)">Technical data.</strong> Our host and CDN (including Cloudflare) may process IP addresses and request metadata for security, delivery, and reliability.</li>
   </ul>
 
@@ -53,6 +54,6 @@
 
   <p class="meta">Last updated: December 2026</p>
   <a class="back" href="/">Back to home</a>
-</div>
+</main>
 </body>
 </html>
