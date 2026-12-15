@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 920" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" role="img" aria-labelledby="title desc">
   <title id="title">Agentic SDLC</title>
-  <desc id="desc">Requirements enter the system. Agents implement and deploy through repeatable CI/CD. QA, pen testing, and performance testing gate release. Issues feedback into the loop. Agents monitor production and react to incidents, always escalating to humans based on classifiers. The system also observes user metrics, feature success criteria, user feedback and social media listening, and feeds those signals back into the loop.</desc>
+  <desc id="desc">Requirements enter the system. Agents implement and deploy through repeatable CI/CD. QA, pen testing, and performance testing gate release. Issues feedback into the loop. Agents monitor production and react to incidents, always escalating to humans based on classifiers. The system also observes user metrics, feature success criteria, user feedback and social media listening, and feeds those signals back into the loop. Transparent background for placement on any surface.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0a1229"/>
-      <stop offset="55%" stop-color="#0c1730"/>
-      <stop offset="100%" stop-color="#132445"/>
-    </linearGradient>
     <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#152648"/>
       <stop offset="100%" stop-color="#101c38"/>
@@ -14,10 +9,6 @@
     <linearGradient id="pathBlue" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#4aa3e8"/>
       <stop offset="100%" stop-color="#3182ce"/>
-    </linearGradient>
-    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#3a9aa8"/>
-      <stop offset="100%" stop-color="#2a7f8e"/>
     </linearGradient>
     <linearGradient id="humanGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#f5f7f9"/>
@@ -31,7 +22,7 @@
       </feMerge>
     </filter>
     <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity=".35"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".28"/>
     </filter>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#3182ce"/>
@@ -47,42 +38,38 @@
     </marker>
   </defs>
 
-  <rect width="1280" height="920" rx="28" fill="url(#bg)"/>
-  <circle cx="1040" cy="160" r="210" fill="#3182ce" opacity=".07"/>
-  <circle cx="220" cy="760" r="190" fill="#2a7f8e" opacity=".06"/>
+  <!-- No canvas fill — transparent for any background -->
 
-  <text x="56" y="52" fill="#7a9eaa" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" letter-spacing="3.2" font-weight="600">KRAKOA DIGITAL · AGENTIC METHODOLOGY</text>
-  <text x="56" y="96" fill="#f5f7f9" font-family="Fraunces,Georgia,serif" font-size="36" font-weight="400">Agentic SDLC</text>
-  <text x="56" y="126" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="15">Agents build, ship, observe and learn. Classifiers escalate to humans.</text>
+  <text x="56" y="42" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" letter-spacing="3.2" font-weight="600">KRAKOA DIGITAL · AGENTIC METHODOLOGY</text>
+  <text x="56" y="84" fill="#0c1730" font-family="Fraunces,Georgia,serif" font-size="34" font-weight="400">Agentic SDLC</text>
+  <text x="56" y="112" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="15">Agents build, ship, observe and learn. Classifiers escalate to humans.</text>
 
-  <!-- Outer ring -->
-  <path d="M160 230 C160 190 205 162 280 162 H990 C1080 162 1140 230 1140 320 V500 C1140 590 1080 650 990 650 H300 C210 650 160 590 160 500 V300"
-        fill="none" stroke="#1b2a4a" stroke-width="16" stroke-linecap="round"/>
-  <path d="M160 230 C160 190 205 162 280 162 H990 C1080 162 1140 230 1140 320 V500 C1140 590 1080 650 990 650 H300 C210 650 160 590 160 500 V300"
-        fill="none" stroke="#3182ce" stroke-width="1.4" stroke-dasharray="5 9" opacity=".5"/>
+  <!-- Subtle path ring (stroke only) -->
+  <path d="M160 220 C160 180 205 152 280 152 H990 C1080 152 1140 220 1140 310 V430 C1140 520 1080 580 990 580 H300 C210 580 160 520 160 430 V290"
+        fill="none" stroke="#3182ce" stroke-width="1.4" stroke-dasharray="5 9" opacity=".35"/>
 
   <!-- 1 Requirements -->
   <g filter="url(#cardShadow)">
-    <rect x="56" y="168" width="196" height="124" rx="18" fill="url(#panel)" stroke="#2a3f66" stroke-width="1"/>
+    <rect x="56" y="152" width="196" height="124" rx="18" fill="url(#panel)" stroke="#2a3f66" stroke-width="1"/>
   </g>
-  <circle cx="86" cy="198" r="13" fill="url(#pathBlue)" filter="url(#softGlow)"/>
-  <text x="86" y="203" text-anchor="middle" fill="#0c1730" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700">1</text>
-  <text x="108" y="203" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Requirements</text>
-  <text x="76" y="236" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Scoped intake lands</text>
-  <text x="76" y="254" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">as work agents can</text>
-  <text x="76" y="272" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">execute.</text>
+  <circle cx="86" cy="182" r="13" fill="url(#pathBlue)" filter="url(#softGlow)"/>
+  <text x="86" y="187" text-anchor="middle" fill="#0c1730" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700">1</text>
+  <text x="108" y="187" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Requirements</text>
+  <text x="76" y="220" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Scoped intake lands</text>
+  <text x="76" y="238" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">as work agents can</text>
+  <text x="76" y="256" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">execute.</text>
 
   <!-- 2 Implement -->
   <g filter="url(#cardShadow)">
-    <rect x="300" y="168" width="206" height="124" rx="18" fill="url(#panel)" stroke="#2a3f66" stroke-width="1"/>
+    <rect x="300" y="152" width="206" height="124" rx="18" fill="url(#panel)" stroke="#2a3f66" stroke-width="1"/>
   </g>
-  <circle cx="330" cy="198" r="13" fill="url(#pathBlue)" filter="url(#softGlow)"/>
-  <text x="330" y="203" text-anchor="middle" fill="#0c1730" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700">2</text>
-  <text x="352" y="203" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Agents implement</text>
-  <text x="320" y="236" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Code, tests and</text>
-  <text x="320" y="254" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">changes inside</text>
-  <text x="320" y="272" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">human limits.</text>
-  <g transform="translate(456 238)">
+  <circle cx="330" cy="182" r="13" fill="url(#pathBlue)" filter="url(#softGlow)"/>
+  <text x="330" y="187" text-anchor="middle" fill="#0c1730" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700">2</text>
+  <text x="352" y="187" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Agents implement</text>
+  <text x="320" y="220" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Code, tests and</text>
+  <text x="320" y="238" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">changes inside</text>
+  <text x="320" y="256" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">human limits.</text>
+  <g transform="translate(456 222)">
     <circle cx="14" cy="10" r="8" fill="none" stroke="#3182ce" stroke-width="2"/>
     <circle cx="14" cy="10" r="2.5" fill="#f5f7f9"/>
     <path d="M4 26 C6 18 22 18 24 26" fill="none" stroke="#2a7f8e" stroke-width="2" stroke-linecap="round"/>
@@ -90,15 +77,15 @@
 
   <!-- 3 Deploy -->
   <g filter="url(#cardShadow)">
-    <rect x="554" y="168" width="214" height="124" rx="18" fill="url(#panel)" stroke="#2a3f66" stroke-width="1"/>
+    <rect x="554" y="152" width="214" height="124" rx="18" fill="url(#panel)" stroke="#2a3f66" stroke-width="1"/>
   </g>
-  <circle cx="584" cy="198" r="13" fill="url(#pathBlue)" filter="url(#softGlow)"/>
-  <text x="584" y="203" text-anchor="middle" fill="#0c1730" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700">3</text>
-  <text x="606" y="203" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Agents deploy</text>
-  <text x="574" y="236" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Repeatable CI/CD</text>
-  <text x="574" y="254" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">pipelines ship every</text>
-  <text x="574" y="272" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">change the same way.</text>
-  <g transform="translate(716 246)">
+  <circle cx="584" cy="182" r="13" fill="url(#pathBlue)" filter="url(#softGlow)"/>
+  <text x="584" y="187" text-anchor="middle" fill="#0c1730" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700">3</text>
+  <text x="606" y="187" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Agents deploy</text>
+  <text x="574" y="220" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Repeatable CI/CD</text>
+  <text x="574" y="238" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">pipelines ship every</text>
+  <text x="574" y="256" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">change the same way.</text>
+  <g transform="translate(716 230)">
     <circle cx="0" cy="8" r="4" fill="#3182ce"/>
     <circle cx="18" cy="8" r="4" fill="#3182ce"/>
     <circle cx="36" cy="8" r="4" fill="#2a7f8e"/>
@@ -107,124 +94,126 @@
 
   <!-- Quality gates -->
   <g filter="url(#cardShadow)">
-    <rect x="816" y="150" width="408" height="160" rx="20" fill="url(#panel)" stroke="#2a7f8e" stroke-width="1.2"/>
+    <rect x="816" y="134" width="408" height="160" rx="20" fill="url(#panel)" stroke="#2a7f8e" stroke-width="1.2"/>
   </g>
-  <text x="844" y="180" fill="#7a9eaa" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2.4" font-weight="600">QUALITY GATES</text>
-  <text x="844" y="204" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Nothing ships unverified</text>
-  <rect x="844" y="224" width="112" height="62" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
-  <text x="900" y="250" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">QA gates</text>
-  <text x="900" y="268" text-anchor="middle" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">accept / reject</text>
-  <rect x="968" y="224" width="112" height="62" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
-  <text x="1024" y="250" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Pen test</text>
-  <text x="1024" y="268" text-anchor="middle" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">security probe</text>
-  <rect x="1092" y="224" width="108" height="62" rx="12" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.2"/>
-  <text x="1146" y="250" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Perf test</text>
-  <text x="1146" y="268" text-anchor="middle" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">load &amp; latency</text>
+  <text x="844" y="164" fill="#7a9eaa" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2.4" font-weight="600">QUALITY GATES</text>
+  <text x="844" y="188" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Nothing ships unverified</text>
+  <rect x="844" y="208" width="112" height="62" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
+  <text x="900" y="234" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">QA gates</text>
+  <text x="900" y="252" text-anchor="middle" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">accept / reject</text>
+  <rect x="968" y="208" width="112" height="62" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
+  <text x="1024" y="234" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Pen test</text>
+  <text x="1024" y="252" text-anchor="middle" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">security probe</text>
+  <rect x="1092" y="208" width="108" height="62" rx="12" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.2"/>
+  <text x="1146" y="234" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Perf test</text>
+  <text x="1146" y="252" text-anchor="middle" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">load &amp; latency</text>
 
   <!-- Production -->
   <g filter="url(#cardShadow)">
-    <rect x="816" y="348" width="408" height="118" rx="20" fill="url(#panel)" stroke="#3182ce" stroke-width="1.2"/>
+    <rect x="816" y="332" width="408" height="118" rx="20" fill="url(#panel)" stroke="#3182ce" stroke-width="1.2"/>
   </g>
-  <text x="844" y="380" fill="#7a9eaa" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2.4" font-weight="600">PRODUCTION</text>
-  <text x="844" y="406" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Agents monitor &amp; react</text>
-  <text x="844" y="430" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Live signals watched. Incidents trigger agent</text>
-  <text x="844" y="448" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">response inside policy bounds.</text>
-  <g transform="translate(1138 392)">
+  <text x="844" y="364" fill="#7a9eaa" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2.4" font-weight="600">PRODUCTION</text>
+  <text x="844" y="390" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Agents monitor &amp; react</text>
+  <text x="844" y="414" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Live signals watched. Incidents trigger agent</text>
+  <text x="844" y="432" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">response inside policy bounds.</text>
+  <g transform="translate(1138 376)">
     <rect x="0" y="0" width="52" height="34" rx="6" fill="none" stroke="#3182ce" stroke-width="2"/>
     <path d="M8 22 L18 12 L28 18 L42 8" fill="none" stroke="#2a7f8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- Observe & learn -->
-  <g filter="url(#cardShadow)">
-    <rect x="300" y="500" width="924" height="168" rx="22" fill="url(#panel)" stroke="#2a7f8e" stroke-width="1.4"/>
-  </g>
-  <text x="332" y="534" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2.4" font-weight="700">OBSERVE &amp; LEARN</text>
-  <text x="332" y="560" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Outcome signals feed the next cycle</text>
-  <text x="332" y="582" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Agents watch what users do and say — then close the loop.</text>
-
-  <rect x="332" y="602" width="196" height="46" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
-  <text x="430" y="630" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">User metrics</text>
-
-  <rect x="540" y="602" width="196" height="46" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
-  <text x="638" y="630" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Success criteria</text>
-
-  <rect x="748" y="602" width="196" height="46" rx="12" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.2"/>
-  <text x="846" y="630" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">User feedback</text>
-
-  <rect x="956" y="602" width="236" height="46" rx="12" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.2"/>
-  <text x="1074" y="630" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Social media listening</text>
-
   <!-- Feedback -->
   <g filter="url(#cardShadow)">
-    <rect x="56" y="348" width="196" height="118" rx="18" fill="url(#panel)" stroke="#2a7f8e" stroke-width="1.2"/>
+    <rect x="56" y="332" width="196" height="118" rx="18" fill="url(#panel)" stroke="#2a7f8e" stroke-width="1.2"/>
   </g>
-  <text x="76" y="380" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" font-weight="700">FEEDBACK</text>
-  <text x="76" y="406" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Signals re-enter</text>
-  <text x="76" y="428" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Gate failures, incidents</text>
-  <text x="76" y="446" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">and outcome signals.</text>
+  <text x="76" y="364" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" font-weight="700">FEEDBACK</text>
+  <text x="76" y="390" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Signals re-enter</text>
+  <text x="76" y="412" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Gate failures, incidents</text>
+  <text x="76" y="430" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">and outcome signals.</text>
+
+  <!-- Escalate next to classifier (short connector) -->
+  <g filter="url(#cardShadow)">
+    <rect x="270" y="348" width="188" height="86" rx="16" fill="#1b2a4a" stroke="#f5f7f9" stroke-width="1.4"/>
+  </g>
+  <circle cx="298" cy="380" r="13" fill="url(#humanGrad)"/>
+  <circle cx="298" cy="376" r="4" fill="#0c1730"/>
+  <path d="M289 390 C291 384 305 384 307 390" fill="none" stroke="#0c1730" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="320" y="376" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Escalate to humans</text>
+  <text x="320" y="396" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">When classifiers say so.</text>
+  <text x="320" y="414" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">Senior judgment accountable.</text>
 
   <!-- Classifier -->
   <g filter="url(#cardShadow)">
-    <path d="M470 380 L555 332 L640 380 L555 428 Z" fill="#152648" stroke="#e8b86d" stroke-width="1.8"/>
+    <path d="M500 391 L575 344 L650 391 L575 438 Z" fill="#152648" stroke="#e8b86d" stroke-width="1.8"/>
   </g>
-  <text x="555" y="372" text-anchor="middle" fill="#e8b86d" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1.4" font-weight="700">CLASSIFIER</text>
-  <text x="555" y="390" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Route by risk</text>
-  <text x="555" y="406" text-anchor="middle" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">authority · severity</text>
+  <text x="575" y="382" text-anchor="middle" fill="#e8b86d" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1.4" font-weight="700">CLASSIFIER</text>
+  <text x="575" y="400" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Route by risk</text>
+  <text x="575" y="416" text-anchor="middle" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">authority · severity</text>
 
-  <!-- Human escalation -->
+  <!-- Observe & learn -->
   <g filter="url(#cardShadow)">
-    <rect x="300" y="704" width="300" height="96" rx="18" fill="#1b2a4a" stroke="#f5f7f9" stroke-width="1.4"/>
+    <rect x="270" y="488" width="954" height="168" rx="22" fill="url(#panel)" stroke="#2a7f8e" stroke-width="1.4"/>
   </g>
-  <circle cx="338" cy="740" r="15" fill="url(#humanGrad)"/>
-  <circle cx="338" cy="735" r="4.5" fill="#0c1730"/>
-  <path d="M328 752 C330 744 346 744 348 752" fill="none" stroke="#0c1730" stroke-width="2" stroke-linecap="round"/>
-  <text x="366" y="736" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Escalate to humans</text>
-  <text x="366" y="756" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Always — when classifiers say so.</text>
-  <text x="366" y="776" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Senior judgment stays accountable.</text>
+  <text x="302" y="522" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2.4" font-weight="700">OBSERVE &amp; LEARN</text>
+  <text x="302" y="548" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Outcome signals feed the next cycle</text>
+  <text x="302" y="570" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Agents watch what users do and say — then close the loop.</text>
+
+  <rect x="302" y="590" width="196" height="46" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
+  <text x="400" y="618" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">User metrics</text>
+
+  <rect x="510" y="590" width="196" height="46" rx="12" fill="#0c1730" stroke="#3182ce" stroke-width="1.2"/>
+  <text x="608" y="618" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Success criteria</text>
+
+  <rect x="718" y="590" width="196" height="46" rx="12" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.2"/>
+  <text x="816" y="618" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">User feedback</text>
+
+  <rect x="926" y="590" width="266" height="46" rx="12" fill="#0c1730" stroke="#2a7f8e" stroke-width="1.2"/>
+  <text x="1059" y="618" text-anchor="middle" fill="#f5f7f9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Social media listening</text>
 
   <!-- Flow arrows -->
-  <path d="M252 230 H294" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
-  <path d="M506 230 H548" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
-  <path d="M768 230 H810" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
-  <path d="M1020 310 V342" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
-  <path d="M1020 466 V494" fill="none" stroke="#2a7f8e" stroke-width="2" marker-end="url(#arrowTeal)"/>
-  <text x="1030" y="486" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">observe</text>
+  <path d="M252 214 H294" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M506 214 H548" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M768 214 H810" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M1020 294 V326" fill="none" stroke="#3182ce" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M1020 450 V482" fill="none" stroke="#2a7f8e" stroke-width="2" marker-end="url(#arrowTeal)"/>
+  <text x="1030" y="470" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">observe</text>
 
-  <!-- gates/issues -> feedback -->
-  <path d="M816 280 H680 V406 H258" fill="none" stroke="#2a7f8e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowTeal)"/>
-  <text x="690" y="330" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">issues</text>
+  <!-- gates issues -> feedback (route around escalate/classifier) -->
+  <path d="M816 264 H700 V300 H154 V326" fill="none" stroke="#2a7f8e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowTeal)"/>
+  <text x="710" y="292" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">issues</text>
 
   <!-- observe -> feedback -->
-  <path d="M300 584 H258 V470" fill="none" stroke="#2a7f8e" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
-  <text x="210" y="560" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">feeds loop</text>
+  <path d="M270 572 H154 V456" fill="none" stroke="#2a7f8e" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <text x="168" y="540" fill="#2a7f8e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">feeds loop</text>
 
   <!-- feedback -> requirements -->
-  <path d="M154 348 V298" fill="none" stroke="#2a7f8e" stroke-width="2" marker-end="url(#arrowTeal)"/>
+  <path d="M154 332 V282" fill="none" stroke="#2a7f8e" stroke-width="2" marker-end="url(#arrowTeal)"/>
 
   <!-- prod -> classifier -->
-  <path d="M816 407 H646" fill="none" stroke="#e8b86d" stroke-width="2" marker-end="url(#arrowWarn)"/>
-  <!-- classifier -> human -->
-  <path d="M520 420 C470 470 430 640 430 700" fill="none" stroke="#f5f7f9" stroke-width="2" marker-end="url(#arrowPaper)"/>
+  <path d="M816 391 H656" fill="none" stroke="#e8b86d" stroke-width="2" marker-end="url(#arrowWarn)"/>
+
+  <!-- classifier -> escalate (short, adjacent) -->
+  <path d="M500 391 H464" fill="none" stroke="#8b9aab" stroke-width="2.2" marker-end="url(#arrowPaper)"/>
+
   <!-- classifier agent react -->
-  <path d="M600 420 C680 455 760 455 816 430" fill="none" stroke="#3182ce" stroke-width="1.6" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
-  <text x="690" y="458" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">agent react</text>
+  <path d="M620 420 C700 448 760 440 816 416" fill="none" stroke="#3182ce" stroke-width="1.6" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+  <text x="700" y="452" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">agent react</text>
 
   <!-- Path mark -->
-  <g transform="translate(1188 848) scale(0.4)" opacity=".35" aria-hidden="true">
+  <g transform="translate(1188 748) scale(0.4)" opacity=".4" aria-hidden="true">
     <path d="M14 86 H38 V62 H62 V38 H86 V14" fill="none" stroke="#3182ce" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/>
-    <circle cx="14" cy="86" r="10" fill="#f5f7f9"/>
-    <circle cx="86" cy="14" r="10" fill="#f5f7f9"/>
+    <circle cx="14" cy="86" r="10" fill="#0c1730"/>
+    <circle cx="86" cy="14" r="10" fill="#0c1730"/>
   </g>
 
   <!-- Legend -->
-  <g transform="translate(56 840)">
+  <g transform="translate(56 740)">
     <circle cx="6" cy="0" r="5" fill="#3182ce"/>
-    <text x="18" y="4" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Agent path</text>
+    <text x="18" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Agent path</text>
     <circle cx="118" cy="0" r="5" fill="#2a7f8e"/>
-    <text x="130" y="4" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Feedback / observe</text>
+    <text x="130" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Feedback / observe</text>
     <circle cx="278" cy="0" r="5" fill="#e8b86d"/>
-    <text x="290" y="4" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Classifier</text>
-    <circle cx="376" cy="0" r="5" fill="#f5f7f9"/>
-    <text x="388" y="4" fill="#8b9aab" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Human escalation</text>
+    <text x="290" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Classifier</text>
+    <circle cx="376" cy="0" r="5" fill="#1b2a4a" stroke="#8b9aab" stroke-width="1"/>
+    <text x="388" y="4" fill="#5a6d82" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Human escalation</text>
   </g>
 </svg>
