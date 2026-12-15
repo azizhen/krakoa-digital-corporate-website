@@ -1,0 +1,14 @@
+node_modules/
+package-lock.json
+
+# Local screenshot / Lighthouse / Playwright output
+lighthouse-*.json
+lighthouse-before.json
+lighthouse-after.json
+screenshot-*.png
+playwright-report/
+test-results/
+
+# Accidental npm init under fonts/
+fonts/package.json
+fonts/package-lock.json

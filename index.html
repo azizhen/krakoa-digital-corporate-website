@@ -6,49 +6,65 @@
 <title>Krakoa Digital | The Agentic Path to Launch</title>
 <meta name="description" content="Our value is senior judgment and accountability. We build with agents, take the software into production, and stay to run it.">
 <link rel="canonical" href="https://krakoadigital.co.za/">
-<meta property="og:title" content="Krakoa Digital | The Agentic Path to Launch, and Beyond">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self' mailto:; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com">
+<meta property="og:title" content="Krakoa Digital | The Agentic Path to Launch">
 <meta property="og:description" content="Our value is senior judgment and accountability. That is what gets the most out of agentic engineering.">
 <meta property="og:url" content="https://krakoadigital.co.za/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://krakoadigital.co.za/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Krakoa Digital | The Agentic Path to Launch">
+<meta name="twitter:description" content="Our value is senior judgment and accountability. That is what gets the most out of agentic engineering.">
+<meta name="twitter:image" content="https://krakoadigital.co.za/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="brand/logos/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Krakoa Digital","url":"https://krakoadigital.co.za/","email":"contact-us@krakoadigital.co.za","areaServed":"Worldwide","description":"We build with agents, take the software into production, and stay to run it."}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Krakoa Digital","legalName":"Krakoa Digital (Pty) Ltd","url":"https://krakoadigital.co.za/","logo":"https://krakoadigital.co.za/brand/logos/mark-path-on-navy.png","email":"contact-us@krakoadigital.co.za","address":{"@type":"PostalAddress","addressLocality":"Cape Town","addressCountry":"ZA"},"areaServed":"Worldwide","description":"We build with agents, take the software into production, and stay to run it."}
 </script>
 <style>
   :root{
     --ink:#0c1730; --ink-2:#152648; --navy:#1b2a4a; --paper:#f5f7f9; --muted:#8b9aab;
-    --line:rgba(245,247,249,.12); --accent:#3182ce; --accent-2:#2a7f8e; --accent-ink:#f5f7f9;
+    --line:rgba(245,247,249,.12); --accent:#2563a8; --accent-2:#6db3c4; --accent-ink:#f5f7f9;
     --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  html{scroll-behavior:smooth;overflow-x:clip}
+  body{background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
   a{color:inherit}
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
+  .skip-link{position:absolute;left:-9999px;top:12px;z-index:100;background:var(--paper);color:var(--ink);padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}
+  .skip-link:focus{left:12px;outline:2px solid var(--accent-2);outline-offset:2px}
+
   header{position:sticky;top:0;z-index:10;background:rgba(12,23,48,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
   .brand svg{width:34px;height:34px;flex:none}
   .brand-text{display:flex;flex-direction:column;line-height:1.05}
   .brand-name{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--paper);letter-spacing:-.01em}
   .brand-name em{font-style:italic}
   .brand-sub{font-size:10px;font-weight:600;letter-spacing:.22em;color:var(--accent-2);margin-top:4px}
-  .nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
-  .nav ul a{text-decoration:none;color:var(--muted)}
-  .nav ul a:hover{color:var(--paper)}
-  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:15px;transition:transform .15s}
+  .nav-toggle{display:none;background:transparent;border:1px solid var(--line);color:var(--paper);border-radius:10px;padding:10px 12px;cursor:pointer;font:inherit;font-size:14px;font-weight:600}
+  .nav-toggle:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+  .site-nav{display:flex;align-items:center;gap:24px;margin-left:auto}
+  .site-nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
+  .site-nav ul a{text-decoration:none;color:var(--muted)}
+  .site-nav ul a:hover,.site-nav ul a:focus-visible{color:var(--paper)}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:15px;transition:transform .15s;border:none;cursor:pointer;font-family:inherit}
   .btn:hover{transform:translateY(-1px)}
+  .btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
   .btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}
 
   .hero{height:calc(50svh - 36px);min-height:280px;max-height:520px;display:flex;align-items:center;padding:40px 0;position:relative;overflow:hidden;
     background:linear-gradient(90deg,#0a1229 0%,#0c1730 55%,#101c38 100%);width:100%}
   .hero::after{content:"";position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:min(52vw,480px);height:min(52vw,480px);
-    border-radius:50%;background:radial-gradient(circle,rgba(49,130,206,.22) 0%,rgba(42,127,142,.12) 38%,transparent 68%);pointer-events:none}
+    border-radius:50%;background:radial-gradient(circle,rgba(37,99,168,.22) 0%,rgba(109,179,196,.12) 38%,transparent 68%);pointer-events:none}
   .hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(24px,4vw,56px)}
   .hero-copy{min-width:0}
   .hero-mark{display:flex;align-items:center;justify-content:flex-end;min-width:0}
@@ -57,50 +73,73 @@
     animation:copy-in .7s ease-out both}
   h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,5.2vw,64px);line-height:1.08;letter-spacing:-.02em;max-width:16ch;color:#fff;
     animation:copy-in .7s ease-out .08s both}
-  h1 em,.lede em{font-style:italic;color:var(--accent);font-weight:500}
+  .hero-sub{margin-top:20px;color:var(--muted);font-size:clamp(16px,2.2vw,19px);max-width:42ch;line-height:1.55;animation:copy-in .7s ease-out .14s both}
+  h1 em,.lede em{font-style:italic;color:#4d9ae6;font-weight:500}
   @keyframes mark-rise{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
   @keyframes copy-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-  @media (prefers-reduced-motion:reduce){.hero-mark svg,.eyebrow,h1{animation:none}}
+  @media (prefers-reduced-motion:reduce){.hero-mark svg,.eyebrow,h1,.hero-sub{animation:none}}
   .intro{padding:40px 0 24px;border-top:1px solid var(--line)}
   .lede{max-width:46em;color:var(--muted);font-size:clamp(16px,2.2vw,19px);margin:0}
   .lede + .lede{margin-top:16px}
   .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 
   section{padding:96px 0;border-top:1px solid var(--line)}
-  .sec-head{display:grid;grid-template-columns:1fr 2fr;gap:48px;margin-bottom:56px}
+  .sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px;margin-bottom:56px}
   h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.01em}
-  .sec-head p{color:var(--muted);max-width:60ch;align-self:end}
+  .sec-head p{color:var(--muted);max-width:60ch;align-self:end;min-width:0}
 
   .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-  .card{background:var(--ink);padding:36px 30px 40px}
-  .num{font-family:var(--serif);color:var(--accent);font-size:15px;margin-bottom:28px}
+  .card{background:var(--ink);padding:36px 30px 40px;min-width:0}
+  .num{font-family:var(--serif);color:#4d9ae6;font-size:15px;margin-bottom:28px}
   .card h3{font-size:21px;font-weight:600;margin-bottom:12px}
   .card p{color:var(--muted);font-size:16px;margin-bottom:18px}
   .card ul{list-style:none;font-size:15px}
   .card li{padding:7px 0;border-top:1px solid var(--line)}
 
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-  .step{padding-top:20px;border-top:2px solid var(--accent)}
+  .step{padding-top:20px;border-top:2px solid var(--accent);min-width:0}
   .step h3{font-size:18px;font-weight:600;margin:6px 0 8px}
   .step p{color:var(--muted);font-size:15px}
-  .step small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .step small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 
-  .about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+  .about > div{min-width:0}
   .about p{color:var(--muted);margin-bottom:18px}
-  .facts{background:var(--ink-2);border:1px solid var(--line);border-radius:18px;padding:32px}
-  .facts dl{display:grid;grid-template-columns:auto 1fr;gap:14px 24px;font-size:15px}
+  .facts{background:var(--ink-2);border:1px solid var(--line);border-radius:18px;padding:32px;min-width:0}
+  .facts dl{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:14px 16px;font-size:15px}
   .facts dt{color:var(--muted)}
+  .facts dd{min-width:0;overflow-wrap:anywhere}
 
-  .contact{text-align:center;padding:120px 0}
-  .contact h2{font-size:clamp(36px,5vw,60px);max-width:16ch;margin:0 auto 20px}
-  .contact p{color:var(--muted);margin-bottom:36px}
+  .placeholder-tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2);border:1px solid var(--line);border-radius:999px;padding:4px 10px;margin-bottom:12px}
+
+  .contact{padding:96px 0}
+  .contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
+  .contact h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:16px}
+  .contact-intro{color:var(--muted);margin-bottom:24px;max-width:50ch}
+  .company-meta{font-size:15px;color:var(--muted);margin-bottom:28px}
+  .company-meta strong{color:var(--paper);font-weight:600}
+  .enquiry{display:grid;gap:14px;background:var(--ink-2);border:1px solid var(--line);border-radius:18px;padding:28px}
+  .enquiry label{display:grid;gap:6px;font-size:14px;color:var(--muted)}
+  .enquiry input,.enquiry textarea{width:100%;background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--paper);font:inherit;font-size:16px}
+  .enquiry input:focus-visible,.enquiry textarea:focus-visible{outline:2px solid var(--accent-2);outline-offset:1px;border-color:transparent}
+  .enquiry textarea{min-height:120px;resize:vertical}
+  .enquiry-note{font-size:13px;color:var(--muted);margin-top:8px}
+  .link-accent{color:var(--accent-2);text-decoration:underline;text-underline-offset:3px}
 
   footer{border-top:1px solid var(--line);padding:32px 0;font-size:13px;color:var(--muted)}
-  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover,footer a:focus-visible{color:var(--paper);text-decoration:underline}
 
   @media (max-width:860px){
-    .nav ul{display:none}
-    .sec-head,.about{grid-template-columns:1fr;gap:20px}
+    .nav-toggle{display:inline-flex;align-items:center}
+    .site-nav{position:absolute;top:72px;left:0;right:0;background:rgba(12,23,48,.97);border-bottom:1px solid var(--line);padding:16px 24px 24px;flex-direction:column;align-items:stretch;display:none}
+    .site-nav.is-open{display:flex}
+    header{position:relative}
+    header.sticky-fixed{position:sticky;top:0}
+    .site-nav ul{flex-direction:column;gap:16px}
+    .site-nav .btn{width:100%;text-align:center}
+    .sec-head,.about,.contact-grid{grid-template-columns:1fr;gap:20px}
     .services{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr 1fr}
     .hero{height:calc(48svh - 36px);min-height:260px;max-height:440px;padding:28px 0}
@@ -125,36 +164,44 @@
 </head>
 <body>
 
-<header>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="sticky-fixed">
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Krakoa Digital home">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M14 86 H38 V62 H62 V38 H86 V14" fill="none" stroke="#3182ce" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/><circle cx="14" cy="86" r="10" fill="#f5f7f9"/><circle cx="86" cy="14" r="10" fill="#f5f7f9"/></svg>
+    <a class="brand" href="/" aria-label="Krakoa Digital home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M14 86 H38 V62 H62 V38 H86 V14" fill="none" stroke="#2563a8" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/><circle cx="14" cy="86" r="10" fill="#f5f7f9"/><circle cx="86" cy="14" r="10" fill="#f5f7f9"/></svg>
       <span class="brand-text">
         <span class="brand-name">Krako<em>a</em></span>
         <span class="brand-sub">DIGITAL</span>
       </span>
     </a>
-    <ul>
-      <li><a href="#offer">Offer</a></li>
-      <li><a href="#believe">Beliefs</a></li>
-      <li><a href="#method">Method</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a class="btn" href="mailto:contact-us@krakoadigital.co.za">Contact us</a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#offer">Offer</a></li>
+        <li><a href="#believe">Beliefs</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn" href="#contact">Contact us</a>
+    </nav>
   </div>
 </header>
 
-<main id="top">
-  <div class="hero" role="banner" aria-label="Krakoa Digital hero">
+<main id="main-content">
+  <div class="hero">
     <div class="wrap">
       <div class="hero-copy">
         <p class="eyebrow">Krakoa Digital</p>
         <h1>The agentic path to <em>launch</em>, and beyond.</h1>
+        <!-- PROPOSED subheading for Aziz approval (see PR description) -->
+        <p class="hero-sub">We help organisations without spare engineering capacity assess, build, and run production software—with senior architects directing agentic delivery.</p>
       </div>
       <div class="hero-mark" aria-hidden="true">
-        <svg viewBox="0 0 100 100" role="img" focusable="false">
-          <path d="M14 86 H38 V62 H62 V38 H86 V14" fill="none" stroke="#3182ce" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/>
+        <svg viewBox="0 0 100 100" role="img" focusable="false" aria-label="">
+          <path d="M14 86 H38 V62 H62 V38 H86 V14" fill="none" stroke="#2563a8" stroke-width="12" stroke-linecap="butt" stroke-linejoin="miter"/>
           <circle cx="14" cy="86" r="10" fill="#f5f7f9"/>
           <circle cx="86" cy="14" r="10" fill="#f5f7f9"/>
         </svg>
@@ -165,7 +212,7 @@
   <div class="intro" id="value">
     <div class="wrap">
       <p class="lede">Our value is senior judgment and accountability. That is what gets the most out of agentic engineering.</p>
-      <p class="lede">AI agents, directed by experienced people, can now build <em>launch ready</em> software in weeks. Most organisations cannot use that yet. They have no engineering team, or a good one with no time to spare.</p>
+      <p class="lede">AI agents, directed by experienced people, can now build <em>launch-ready</em> software in weeks. Most organisations cannot use that yet. They have no engineering team, or a good one with no time to spare.</p>
       <p class="lede">We close that gap. We build with agents, take the software into production, and stay to run it.</p>
       <div class="cta">
         <a class="btn" href="#offer">What we offer</a>
@@ -173,6 +220,15 @@
       </div>
     </div>
   </div>
+
+  <section id="who">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Who we are</h2>
+        <p>Krakoa Digital (Pty) Ltd is a Cape Town–based studio. We combine senior architecture with agentic engineering to ship and operate software for clients who need outcomes, not bench time.</p>
+      </div>
+    </div>
+  </section>
 
   <section id="offer">
     <div class="wrap">
@@ -217,7 +273,7 @@
       </div>
       <div class="steps">
         <div class="step"><small>Decide</small><h3>People decide</h3><p>Senior architects make every decision that shapes a system. Agents build inside limits a person has set.</p></div>
-        <div class="step"><small>Both ends</small><h3>People check the result</h3><p>The tools will keep changing. Someone still has to say what should be built, and check that what was built is right.</p></div>
+        <div class="step"><small>Check</small><h3>People check the result</h3><p>The tools will keep changing. Someone still has to say what should be built, and check that what was built is right.</p></div>
         <div class="step"><small>Accountable</small><h3>We answer for it</h3><p>If an agent gets it wrong, the decision behind it was ours. Every client knows the architect accountable for their system.</p></div>
         <div class="step"><small>Engineering</small><h3>It has to hold</h3><p>We build tested, traceable, secure and compliant software that holds up under real customers, an audit and a bad day.</p></div>
       </div>
@@ -238,13 +294,42 @@
     </div>
   </section>
 
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Case studies &amp; testimonials</h2>
+        <p>Representative work and client voices will be published here once approved.</p>
+      </div>
+      <!-- PLACEHOLDER: Replace case study titles, sectors, and metrics with approved client stories before publish. -->
+      <div class="services">
+        <div class="card">
+          <span class="placeholder-tag">Placeholder</span>
+          <h3>[Client sector] — production platform</h3>
+          <p>[Short outcome summary: scope delivered, time to production, and how Assess / Build / Run applied.]</p>
+        </div>
+        <div class="card">
+          <span class="placeholder-tag">Placeholder</span>
+          <h3>[Client sector] — agentic modernisation</h3>
+          <p>[Short outcome summary: legacy constraints, delivery approach, and operational handover.]</p>
+        </div>
+        <div class="card">
+          <span class="placeholder-tag">Placeholder</span>
+          <h3>Testimonial</h3>
+          <!-- PLACEHOLDER: Replace with a real quote, name, role, and organisation once approved. -->
+          <p>&ldquo;[Client quote about accountability, speed, and production readiness.]&rdquo;</p>
+          <p style="color:var(--muted);font-size:14px;margin-top:12px">— [Name], [Role], [Organisation]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="about">
     <div class="wrap about">
       <div>
         <h2 style="margin-bottom:24px">About Krakoa Digital</h2>
         <p>We build with agents, take the software into production, and stay to run it. The value is senior judgment, and the accountability that comes with it.</p>
         <p>Krakoa Digital runs on agentic-native principles. We do not bolt agents onto a conventional consultancy. Our own work is directed by experienced people, executed by agents, and held to the same standards we sell: clear scope, tested delivery, and someone accountable at both ends.</p>
-        <p>Our experience spans aviation, insurance, asset management, financial services, streaming media, e-sports, travel, healthcare and government.</p>
+        <p>Our experience spans aviation, insurance, asset management, financial services, streaming media, esports, travel, healthcare and government.</p>
       </div>
       <div class="facts">
         <dl>
@@ -252,28 +337,88 @@
           <dt>Method</dt><dd>Agentic Methodology</dd>
           <dt>Offer</dt><dd>Assess, Build, Run</dd>
           <dt>Pricing</dt><dd>Outcomes, never hours</dd>
-          <dt>Contact</dt><dd><a href="mailto:contact-us@krakoadigital.co.za" style="color:inherit;text-decoration:none">contact-us@krakoadigital.co.za</a></dd>
+          <dt>Company</dt><dd>Krakoa Digital (Pty) Ltd</dd>
+          <dt>Registration</dt><dd>2026/944196/07</dd>
+          <dt>Location</dt><dd>Cape Town, South Africa</dd>
+          <dt>Contact</dt><dd><a href="mailto:contact-us@krakoadigital.co.za" class="link-accent">contact-us@krakoadigital.co.za</a></dd>
         </dl>
       </div>
     </div>
   </section>
 
   <section id="contact" class="contact">
-    <div class="wrap">
-      <h2>We charge for outcomes, never for hours.</h2>
-      <p>Assess for a fixed fee. Build for a fixed price. Run for a monthly fee.</p>
-      <a class="btn" href="mailto:contact-us@krakoadigital.co.za">Contact us</a>
-      <p style="margin-top:18px;font-size:15px"><a href="mailto:contact-us@krakoadigital.co.za" style="color:var(--accent-2);text-decoration:none">contact-us@krakoadigital.co.za</a></p>
+    <div class="wrap contact-grid">
+      <div>
+        <h2>We charge for outcomes, never for hours.</h2>
+        <p class="contact-intro">Assess for a fixed fee. Build for a fixed price. Run for a monthly fee.</p>
+        <p class="company-meta"><strong>Krakoa Digital (Pty) Ltd</strong><br>Cape Town, South Africa<br>Reg. 2026/944196/07</p>
+        <p class="contact-intro">Prefer email? <a href="mailto:contact-us@krakoadigital.co.za" class="link-accent">contact-us@krakoadigital.co.za</a></p>
+      </div>
+      <form id="enquiry" class="enquiry" action="#" method="get">
+        <label>Name
+          <input name="name" type="text" required autocomplete="name">
+        </label>
+        <label>Email
+          <input name="email" type="email" required autocomplete="email">
+        </label>
+        <label>Organisation (optional)
+          <input name="organisation" type="text" autocomplete="organization">
+        </label>
+        <label>Message
+          <textarea name="message" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send enquiry</button>
+        <p class="enquiry-note">Opens your email app with a draft to our team. No data is stored on this website.</p>
+      </form>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© <span id="y">2026</span> Krakoa Digital</span>
-    <span><a href="mailto:contact-us@krakoadigital.co.za" style="color:inherit;text-decoration:none">contact-us@krakoadigital.co.za</a></span>
+    <span>© <span id="y">2026</span> Krakoa Digital (Pty) Ltd</span>
+    <span>
+      <a href="mailto:contact-us@krakoadigital.co.za">contact-us@krakoadigital.co.za</a>
+      · <a href="privacy.html">Privacy notice</a>
+    </span>
   </div>
 </footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+(function () {
+  var toggle = document.getElementById('nav-toggle');
+  var nav = document.getElementById('site-nav');
+  if (!toggle || !nav) return;
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? 'Close' : 'Menu';
+  });
+  nav.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = 'Menu';
+    });
+  });
+})();
+(function () {
+  var form = document.getElementById('enquiry');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var data = new FormData(form);
+    var name = (data.get('name') || '').toString().trim();
+    var email = (data.get('email') || '').toString().trim();
+    var org = (data.get('organisation') || '').toString().trim();
+    var message = (data.get('message') || '').toString().trim();
+    var subject = encodeURIComponent('Website enquiry' + (name ? ' from ' + name : ''));
+    var body = encodeURIComponent(
+      'Name: ' + name + '\nEmail: ' + email + (org ? '\nOrganisation: ' + org : '') + '\n\n' + message
+    );
+    window.location.href = 'mailto:contact-us@krakoadigital.co.za?subject=' + subject + '&body=' + body;
+  });
+})();
+</script>
 </body>
 </html>
