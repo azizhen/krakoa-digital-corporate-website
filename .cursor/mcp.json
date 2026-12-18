@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "mem0": {
-      "url": "https://mem0-417056541110.us-east1.run.app/mcp",
+      "url": "https://mem0-r3sgojqkqq-ue.a.run.app/mcp",
       "headers": {
         "Authorization": "Bearer ${env:MEM0_API_KEY}"
       }
